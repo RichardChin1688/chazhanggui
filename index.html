@@ -3,964 +3,634 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>茶掌柜 · AI 智能管理系统</title>
-<meta name="description" content="茶掌柜是茶企的经营管家：一位大掌柜替老板看清全盘，六位小掌柜分头管货、管味、管信任、管风险、管客户、管时令。">
+<title>茶掌柜 · V17 电商套图与带货成片</title>
+<meta name="description" content="茶掌柜 —— 让每一个懂茶的人，都拥有一支自己的 AI 团队。">
 <meta name="theme-color" content="#111214">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23C9A464%22/><text x=%2216%22 y=%2223%22 font-size=%2218%22 text-anchor=%22middle%22 fill=%22%23111214%22 font-family=%22sans-serif%22 font-weight=%22bold%22>茶</text></svg>">
 <link rel="stylesheet" href="assets/app.css">
-</head>
+<link id="themeCss" rel="stylesheet" href="assets/day.css">
+  <link rel="stylesheet" href="assets/layout-v8.css">
+  <link rel="stylesheet" href="assets/layout-v9.css">
+  <link rel="stylesheet" href="assets/layout-v11.css">
+  <link rel="stylesheet" href="assets/layout-v12.css">
+  <link rel="stylesheet" href="assets/layout-v13.css">
+<style>.giftMock{flex:none;position:relative;width:86px;height:82px;display:flex;align-items:center;justify-content:center;gap:5px;background:linear-gradient(135deg,#581711,#993821);border-radius:10px}.giftMock i{background:linear-gradient(90deg,#50221b,#aa5233,#55211b);width:21px;height:34px;margin-bottom:11px;border:1px solid #daa662;border-top:4px solid #e8c493;border-radius:4px}.giftMock small{position:absolute;bottom:3px;color:#f6dfac;font-size:9px}.w-media[data-zoom]{cursor:zoom-in}.wcard[hidden]{display:none!important}.recent-item[data-zoom] img{object-fit:cover}#worksGrid .w-media img[src*="tea-photos"]{object-fit:cover;width:100%;height:100%}a.link-btn{text-decoration:underline}.quick-edit{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;margin:14px 0 24px}.recent-strip .ri-media{background:#edebdf}.recent-strip button:nth-child(n+2) .ri-media img{object-fit:contain;position:relative;z-index:1}.recent-strip .ri-media .ri-tag{z-index:3}.recent-strip .ri-media:before{content:"";position:absolute;inset:-15px;background:center/cover var(--shot);filter:blur(14px) brightness(.79)}.recent-strip button:nth-child(2){--shot:url('assets/tea-photos/cake.jpg')}.recent-strip button:nth-child(3){--shot:url('assets/tea-photos/glass.jpg')}.recent-strip button:nth-child(4){--shot:url('assets/tea-photos/mountain.jpg')}</style></head>
 <body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="M21 15l-5-5L5 20"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4.5-1L20 7.5 16.5 4 5 15.5z"/><path d="M14 6.5l3.5 3.5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 16v-5M11 16V7M16 16v-8M21 16V4"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 20c0-8 5-14 14-16-1 9-5 14-14 16z"/><path d="M5 20c2-5 5-8 9-10"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3 7.5-8 9-5-1.5-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18"/><path d="M16 15h2"/></symbol>
+  <symbol id="i-net" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 11l10-4M7 13l10 4"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-4 2-4-2-3 2z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 17h12l-1.5-2.5V10a4.5 4.5 0 00-9 0v4.5z"/><path d="M10 19a2 2 0 004 0"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M3 11l18-8-7 18-3-7z"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.4l6.1-.9z"/></symbol>
+</svg>
 
 <div class="side-mask" id="sideMask"></div>
 
-<!-- ==================== 侧栏 ==================== -->
 <aside class="side" id="side">
   <div class="side-logo">
     <div class="logo-mark">茶</div>
     <div>
       <div class="logo-txt">茶掌<em>柜</em></div>
-      <div class="logo-sub">AI 智能管理系统</div>
+      <div class="logo-sub">茶行业 AI 智能体平台</div>
     </div>
   </div>
+  <div class="role-switch" id="roleSwitch" aria-label="经营身份">
+    <button data-role="tea" class="on">茶养师</button>
+    <button data-role="store">门店</button>
+    <button data-role="corp">茶企</button>
+  </div>
+  <div class="role-note">一人可兼任 · 切换保留历史任务 · 权限以账号授权为准</div>
   <div class="side-scroll">
-    <div class="sb-item on" data-v="dash"><span class="ico">▦</span>掌柜晨会</div>
+    <div class="sb-item on" data-v="home"><svg class="ic"><use href="#i-home"/></svg><span class="sb-txt">工作台<em>先办事 · 后报表</em></span></div>
 
-    <div class="sb-grp">六位掌柜</div>
-    <div class="sb-item" data-v="stock">
-      <span class="ico">🧾</span>
-      <span class="sb-txt">看仓掌柜<em>管货和钱 · 该收多少料</em></span>
-      <span class="badge">2</span>
-    </div>
-    <div class="sb-item" data-v="flavor">
-      <span class="ico">🍵</span>
-      <span class="sb-txt">风味掌柜<em>管口感 · 批次稳不稳</em></span>
-    </div>
-    <div class="sb-item" data-v="trace">
-      <span class="ico">🔍</span>
-      <span class="sb-txt">验货掌柜<em>管信任 · 客户扫码看</em></span>
-    </div>
-    <div class="sb-item" data-v="check">
-      <span class="ico">🛡</span>
-      <span class="sb-txt">把关掌柜<em>管不出事 · 发前先过</em></span>
-      <span class="badge">9</span>
-    </div>
-    <div class="sb-item" data-v="cust">
-      <span class="ico">👥</span>
-      <span class="sb-txt">识人掌柜<em>管客户 · 谁该回来了</em></span>
-      <span class="badge warn">6</span>
-    </div>
-    <div class="sb-item" data-v="care">
-      <span class="ico">🌿</span>
-      <span class="sb-txt">茶养掌柜<em>管喝什么 · 时令配茶</em></span>
-    </div>
+    <div class="sb-grp">我的 AI 团队</div>
+    <div class="sb-item" data-work="chief"><svg class="ic"><use href="#i-spark"/></svg><span class="sb-txt">大掌柜<em>统筹调度 · 一句话办事</em></span><span class="tag">AI</span></div>
+    <div class="sb-grp" id="teamGroupTitle">茶养师常用</div>
+    <div id="roleTeam"></div>
+    <div class="sb-item" data-v="workshops"><svg class="ic"><use href="#i-folder"/></svg><span class="sb-txt">全部工作坊<em>5 坊 · 26 项专业能力</em></span><span class="badge">26</span></div>
 
-    <div class="sb-grp">日常</div>
-    <div class="sb-item" data-v="chat"><span class="ico">✦</span>问掌柜<span class="badge warn">3</span></div>
-    <div class="sb-item" data-v="orders"><span class="ico">▤</span>订单<span class="badge">2</span></div>
-    <div class="sb-item" data-v="shop"><span class="ico">⚙</span>门店与账号</div>
+    <div class="sb-grp">我的生意</div>
+    <div class="sb-item" data-v="products"><svg class="ic"><use href="#i-leaf"/></svg><span class="sb-txt">我的商品<em>包装照 · 规格 · 授权</em></span></div>
+    <div class="sb-item" data-v="tasks"><svg class="ic"><use href="#i-clock"/></svg><span class="sb-txt">我的任务<em>进度 · 费用 · 结果</em></span><span class="badge" id="taskBadge">0</span></div>
+    <div class="sb-item" data-v="collab"><svg class="ic"><use href="#i-net"/></svg><span class="sb-txt">茶品选货中心<em>选品 · 授权 · 推广包</em></span><span class="tag hot">选品</span></div>
+    <div class="sb-item" data-v="works"><svg class="ic"><use href="#i-folder"/></svg><span class="sb-txt">作品台</span><span class="badge">24</span></div>
+    <div class="sb-item" data-v="house"><svg class="ic"><use href="#i-house"/></svg><span class="sb-txt">我的茶馆</span></div>
+
+    <div class="sb-grp">专业成长</div>
+    <div class="sb-item" data-v="growth"><svg class="ic"><use href="#i-star"/></svg><span class="sb-txt">专业成长<em>个人 IP · 训练 · 陪练</em></span></div>
+
+    <div class="sb-grp" data-roles="store,corp">企业经营</div>
+    <div class="sb-item" data-v="biz" data-roles="store,corp"><svg class="ic"><use href="#i-wallet"/></svg><span class="sb-txt">企业经营<em>销售 · 库存 · 渠道</em></span></div>
+    <div class="sb-item" data-v="orders" data-roles="store,corp"><svg class="ic"><use href="#i-receipt"/></svg><span class="sb-txt">订单与结算</span><span class="badge warn">2</span></div>
   </div>
   <div class="side-foot">
     <div class="who">
       <div class="avatar">秦</div>
-      <div>
-        <div style="color:var(--text2);font-size:12.5px;">秦老板</div>
-        <div style="font-size:11px;">启橙茶业 · 总店</div>
-      </div>
+      <div class="who-txt"><b>秦老板</b><small id="whoSub">茶养师 · 个人创业者</small></div>
+      <span class="online" title="在线"></span>
     </div>
   </div>
 </aside>
 
-<!-- ==================== 主区 ==================== -->
 <div class="main">
-  <div class="mobile-bar">
-    <div class="mb-btn" id="mbBtn">☰</div>
-    <div class="mb-title" id="mbTitle">工作台</div>
-  </div>
-
-  <div class="top">
-    <div class="top-title">工作台<span class="crumb" id="crumb">今日总览</span></div>
+  <div class="topbar">
+    <button class="mb-btn" id="mbBtn" aria-label="打开菜单"><svg class="ic"><use href="#i-menu"/></svg></button>
+    <div class="top-title" id="topTitle">工作台<span class="crumb" id="crumb">首页</span></div>
     <div class="top-search">
-      <span class="si">⌕</span>
-      <input type="text" placeholder="搜订单号 / 客户 / 批次…">
+      <svg class="ic si"><use href="#i-search"/></svg>
+      <input id="globalSearch" type="text" placeholder="搜任务、作品、客户、茶品…">
     </div>
     <div class="top-right">
-      <span class="top-date" id="today">2026-11-19 周四</span>
-      <span class="chip-live"><i></i>掌柜在岗</span>
-      <div class="avatar">秦</div>
+      <button class="icon-btn theme-toggle" id="themeToggle" title="切换到夜间版" aria-label="切换到夜间版">
+        <svg class="ic tt-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8.5 8.5 0 1020 14.5z"/></svg>
+        <svg class="ic tt-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+      </button>
+      <button class="icon-btn font-toggle" id="fontToggle" title="大字模式">A</button>
+      <span class="role-chip" id="roleChip">茶养师</span>
+      <button class="icon-btn status-btn" id="statusToggle" title="工作区状态" aria-label="工作区状态">态</button>
+      <div class="status-pop" id="statusPop" hidden>
+        <div class="sp-row"><span>版本</span><b>V16.1 · 商品/任务/授权闭环</b></div>
+        <div class="sp-row"><span>服务</span><b id="wfStatus" class="wf-chip">检测中…</b></div>
+        <div class="sp-row"><span>模型</span><b id="wfCaps">—</b></div>
+        <div class="sp-row"><span>日期</span><b class="top-date">2026-12-18 周五</b></div>
+        <div class="sp-row"><span>示例数据</span><b>部分统计为本地示例，正式使用前需接真实经营数据</b></div>
+        <div class="sp-row"><span>在岗</span><b>大掌柜 + 6 位伙计</b></div>
+      </div>
+      <button class="icon-btn" aria-label="通知"><svg class="ic"><use href="#i-bell"/></svg><i class="dot"></i></button>
+      <button class="login-state" id="loginState" type="button" title="登录 / 注册">未登录</button>
+      <button class="avatar" id="avatarBtn" title="登录 / 注册" aria-label="登录或账号">秦</button>
     </div>
   </div>
 
   <div class="content" id="content">
-
-    <!-- ========== 工作台 ========== -->
-    <!-- ========== 掌柜晨会（工作台首页） ========== -->
-<section class="view on" id="v-dash">
-
-  <!-- 晨会头 -->
-  <div class="morn-head">
-    <div class="morn-left">
-      <div class="morn-hi" id="mornHi">秦老板，早</div>
-      <div class="morn-sub">六位掌柜已经在岗，今天有 <b id="mornCount">5</b> 件事等您定。</div>
-    </div>
-    <div class="morn-right">
-      <button class="btn sm">昨日复盘</button>
-      <button class="btn sm primary" data-go="chat">问一句</button>
-    </div>
-  </div>
-
-  <!-- 大数：几个亿的盘子 -->
-  <div class="bigrow">
-    <div class="big">
-      <div class="bk">今年累计销售</div>
-      <div class="bv">2.14<small>亿</small></div>
-      <div class="bd up">▲ 18.6% 同比</div>
-      <div class="bbar"><i style="width:78%"></i></div>
-      <div class="bn">年度目标 2.75 亿 · 已完成 78%</div>
-    </div>
-    <div class="big">
-      <div class="bk">库存周转</div>
-      <div class="bv">2.34<small>次/年</small></div>
-      <div class="bd down">▼ 0.18 · 落后行业均值</div>
-      <div class="bbar j"><i style="width:47%"></i></div>
-      <div class="bn">积压货值 3,860 万 · 占总库存 41%</div>
-    </div>
-    <div class="big">
-      <div class="bk">综合毛利率</div>
-      <div class="bv">41.2<small>%</small></div>
-      <div class="bd up">▲ 2.4pt 同比</div>
-      <div class="bbar"><i style="width:69%"></i></div>
-      <div class="bn">礼品线 46.8% · 口粮线 32.1%</div>
-    </div>
-    <div class="big">
-      <div class="bk">在途货款</div>
-      <div class="bv">1,864<small>万</small></div>
-      <div class="bd down">▲ 6 位经销商超 60 天</div>
-      <div class="bbar r"><i style="width:62%"></i></div>
-      <div class="bn">占总应收 34% · 建议今日催收</div>
-    </div>
-  </div>
-
-  <!-- 六位掌柜晨报 -->
-  <div class="morn-title">
-    <span>今日掌柜晨报</span>
-    <span class="mt-line"></span>
-    <span class="mt-note">每人只说一件最要紧的</span>
-  </div>
-
-  <div class="briefs">
-
-    <!-- 看仓 -->
-    <article class="brief" data-go="stock">
-      <div class="b-head">
-        <div class="b-ico">🧾</div>
-        <div class="b-name">看仓掌柜<em>管货和钱 · 该收多少料</em></div>
-        <div class="b-lvl red">急</div>
-      </div>
-      <div class="b-say">
-        “这批 <b>800 斤古树料</b>，我建议您只收 <b>500 斤</b>。”
-      </div>
-      <div class="b-why">
-        按现在动销，多收的 300 斤要压 <b>11 个月</b>，
-        吃掉的现金流约 <b>¥186 万</b>。而明年 4 月前云南还有两批同山头的料会到，
-        价格可能低 8%。
-      </div>
-      <div class="b-kpi">
-        <span>积压货值 <b>3,860 万</b></span>
-        <span>可售天数 <b class="r">6 天</b></span>
-      </div>
-      <div class="b-act"><span class="b-btn">看收料测算 →</span><span class="b-time">今早 7:40 生成</span></div>
-    </article>
-
-    <!-- 风味 -->
-    <article class="brief" data-go="flavor">
-      <div class="b-head">
-        <div class="b-ico">🍵</div>
-        <div class="b-name">风味掌柜<em>管口感 · 批次稳不稳</em></div>
-        <div class="b-lvl amber">注意</div>
-      </div>
-      <div class="b-say">
-        “B2311 这批和基准差 <b>4.7%</b>，出口单不能发。”
-      </div>
-      <div class="b-why">
-        客户喝着会觉出“比上次淡”。拼配加 <b>12% 的 B2305</b> 能拉回基准，
-        成本每斤只多 <b>¥3.4</b>。改完这一批还能赶上本周五的柜期。
-      </div>
-      <div class="b-kpi">
-        <span>在库批次 <b>148 个</b></span>
-        <span>本月偏差超限 <b class="r">3 批</b></span>
-      </div>
-      <div class="b-act"><span class="b-btn">看拼配方案 →</span><span class="b-time">今早 6:20 生成</span></div>
-    </article>
-
-    <!-- 验货 -->
-    <article class="brief" data-go="trace">
-      <div class="b-head">
-        <div class="b-ico">🔍</div>
-        <div class="b-name">验货掌柜<em>管信任 · 客户扫码看</em></div>
-        <div class="b-lvl jade">好</div>
-      </div>
-      <div class="b-say">
-        “本月扫码 <b>4,860 次</b>，二次购买率比没扫的高 <b>31%</b>。”
-      </div>
-      <div class="b-why">
-        扫码看过检测报告的客户，客单价比普通客户高 <b>¥180</b>。
-        但还有 <b>37 个批次</b>没建档案——那几个正要进商超，缺了就过不了审。
-      </div>
-      <div class="b-kpi">
-        <span>建档批次 <b>111 / 148</b></span>
-        <span>缺档 <b class="r">37 个</b></span>
-      </div>
-      <div class="b-act"><span class="b-btn">补建档 →</span><span class="b-time">今早 8:00 生成</span></div>
-    </article>
-
-    <!-- 把关 -->
-    <article class="brief" data-go="check">
-      <div class="b-head">
-        <div class="b-ico">🛡</div>
-        <div class="b-name">把关掌柜<em>管不出事 · 发前先过</em></div>
-        <div class="b-lvl red">急</div>
-      </div>
-      <div class="b-say">
-        “昨天 <b>286 条</b>内容里，拦下 <b>9 条</b>，其中 2 条会招事。”
-      </div>
-      <div class="b-why">
-        一条写了“降三高”，一条写了“古树纯料·绝无拼配”——
-        后者是<b>虚假宣传</b>，打假人专挑这种。都已改好，等您点头发布。
-      </div>
-      <div class="b-kpi">
-        <span>本月巡查 <b>6,240 条</b></span>
-        <span>风险拦截 <b class="r">71 条</b></span>
-      </div>
-      <div class="b-act"><span class="b-btn">看这 9 条 →</span><span class="b-time">今早 6:00 生成</span></div>
-    </article>
-
-    <!-- 识人 -->
-    <article class="brief" data-go="cust">
-      <div class="b-head">
-        <div class="b-ico">👥</div>
-        <div class="b-name">识人掌柜<em>管客户 · 谁该回来了</em></div>
-        <div class="b-lvl amber">注意</div>
-      </div>
-      <div class="b-say">
-        “<b>6 位经销商</b>三个月没进货了，他们去年做了 <b>2,100 万</b>。”
-      </div>
-      <div class="b-why">
-        这 6 位去年合计占您经销盘 <b>19%</b>。其中 3 位是被竞品用
-        “小单快补”挖走的，不是嫌贵。我把话术和补货方案都备好了。
-      </div>
-      <div class="b-kpi">
-        <span>活跃经销商 <b>184 家</b></span>
-        <span>沉睡 <b class="r">6 家</b></span>
-      </div>
-      <div class="b-act"><span class="b-btn">看唤醒方案 →</span><span class="b-time">今早 7:10 生成</span></div>
-    </article>
-
-    <!-- 茶养 -->
-    <article class="brief" data-go="care">
-      <div class="b-head">
-        <div class="b-ico">🌿</div>
-        <div class="b-name">茶养掌柜<em>管喝什么 · 时令配茶</em></div>
-        <div class="b-lvl jade">好</div>
-      </div>
-      <div class="b-say">
-        “小雪到了，去年这个时令，<b>老白茶</b>卖得比平时快 <b>2.4 倍</b>。”
-      </div>
-      <div class="b-why">
-        库存里有 <b>310 饼</b>老白茶压着 210 天。这一波时令推一把，
-        能清掉 <b>六成</b>，还不用降价——配好时令话术直接发就行。
-      </div>
-      <div class="b-kpi">
-        <span>时令在推 <b>3 款</b></span>
-        <span>可清库存 <b class="j">186 饼</b></span>
-      </div>
-      <div class="b-act"><span class="b-btn">看时令方案 →</span><span class="b-time">今早 7:00 生成</span></div>
-    </article>
-
-  </div>
-
-  <!-- 底部：待您定的事 -->
-  <div class="todo-strip">
-    <div class="ts-h">今天等您点头的 <b>5</b> 件事</div>
-    <div class="ts-list">
-      <div class="ts-item"><span class="tag bad">急</span>古树料收 500 斤还是 800 斤</div>
-      <div class="ts-item"><span class="tag bad">急</span>9 条被拦内容，确认改好的版本</div>
-      <div class="ts-item"><span class="tag warn">今日</span>6 位沉睡经销商的唤醒方案</div>
-      <div class="ts-item"><span class="tag warn">今日</span>B2311 拼配调整，赶周五柜期</div>
-      <div class="ts-item"><span class="tag info">本周</span>37 个批次补建档，进商超要用</div>
-    </div>
-  </div>
-
-</section>
-
-<section class="view" id="v-stock">
-  <div class="page-head">
-    <h2>看仓掌柜</h2>
-    <div class="sub">管货和钱 · 该收多少料、哪批该动</div>
-    <div class="acts"><button class="btn">导出库存</button><button class="btn primary">＋ 新建收料单</button></div>
-  </div>
-
-  <div class="judge">
-    <div class="judge-ico">🧾</div>
-    <div class="judge-body">
-      <div class="judge-k">掌柜判断 <span>今早 7:40 生成</span></div>
-      <div class="judge-say">这批 <b>800 斤古树料</b>，建议只收 <b>500 斤</b>；另有两款压了半年以上，该在春节前动掉。</div>
-      <div class="judge-why">依据：按近 30 天动销推算，多收的 300 斤要压 11 个月，占用现金流约 <b>186 万</b>；老白茶 310 饼、金骏眉礼盒 88 盒均已超 170 天未动。</div>
-    </div>
-    <div class="judge-act">
-      <button class="btn primary">采纳建议</button>
-      <button class="btn">看测算过程</button>
-    </div>
-  </div>
-
-  <div class="grid g-kpi" style="margin-bottom:16px;">
-    <div class="kpi"><div class="k">库存总货值</div><div class="v">9,420 <small>万</small></div><div class="d flat">周转 2.34 次/年</div></div>
-    <div class="kpi"><div class="k">积压货值</div><div class="v">3,860 <small>万</small></div><div class="d down">占库存 41%</div></div>
-    <div class="kpi"><div class="k">在库批次</div><div class="v">148 <small>个</small></div><div class="d flat">涉及 62 个品项</div></div>
-    <div class="kpi"><div class="k">本月收料</div><div class="v">1,240 <small>万</small></div><div class="d up">▲ 收料价低于去年 8%</div></div>
-    <div class="kpi"><div class="k">可售不足 15 天</div><div class="v">7 <small>款</small></div><div class="d down">2 款已断货</div></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px;">
-    <div class="card-h"><h3>待您定的收料单</h3><span class="hint">3 张</span></div>
-    <div class="tbl-wrap">
-      <table class="tbl">
-        <thead><tr><th>原料</th><th>产地 / 山头</th><th class="r">报量</th><th class="r">报价</th><th class="r">掌柜建议</th><th class="c">理由</th><th class="c">操作</th></tr></thead>
-        <tbody>
-          <tr>
-            <td>古树晒青（春料）</td><td class="sub">勐库 · 冰岛五寨</td>
-            <td class="r num">800 斤</td><td class="r num">¥ 2,300/斤</td>
-            <td class="r"><span class="tag bad">只收 500 斤</span></td>
-            <td class="c sub">多收 300 斤要压 11 个月</td>
-            <td class="c"><button class="btn sm">确认</button></td>
-          </tr>
-          <tr>
-            <td>福鼎大白（白牡丹）</td><td class="sub">福建 · 点头镇</td>
-            <td class="r num">2,000 斤</td><td class="r num">¥ 180/斤</td>
-            <td class="r"><span class="tag ok">可全收</span></td>
-            <td class="c sub">动销稳定，可售 58 天</td>
-            <td class="c"><button class="btn sm">确认</button></td>
-          </tr>
-          <tr>
-            <td>金骏眉（芽头）</td><td class="sub">武夷山 · 桐木关</td>
-            <td class="r num">600 斤</td><td class="r num">¥ 1,450/斤</td>
-            <td class="r"><span class="tag warn">暂缓</span></td>
-            <td class="c sub">礼盒线库存已够卖 176 天</td>
-            <td class="c"><button class="btn sm">暂缓</button></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <div class="grid g-2-1">
-    <div class="card">
-      <div class="card-h"><h3>库存批次（按紧急程度排）</h3><span class="hint">共 148 个批次，列前 8</span><span class="more">看全表 →</span></div>
-      <div class="tbl-wrap">
-        <table class="tbl">
-          <thead><tr><th>品名</th><th>批次</th><th class="r">现存</th><th class="r">可售天数</th><th class="r">近 30 天动销</th><th class="c">建议动作</th></tr></thead>
-          <tbody>
-            <tr><td>古树晒红 357g</td><td class="sub">B2309</td><td class="r num">14 饼</td><td class="r"><span class="tag bad">6 天</span></td><td class="r num">68 饼</td><td class="c"><span class="tag warn">紧急补 40 饼</span></td></tr>
-            <tr><td>明前龙井 250g</td><td class="sub">L2403</td><td class="r num">42 袋</td><td class="r"><span class="tag bad">13 天</span></td><td class="r num">96 袋</td><td class="c"><span class="tag warn">补 60 袋</span></td></tr>
-            <tr><td>金骏眉礼盒</td><td class="sub">H2312</td><td class="r num">88 盒</td><td class="r"><span class="tag bad">176 天</span></td><td class="r num">15 盒</td><td class="c"><span class="tag bad">改组合装清仓</span></td></tr>
-            <tr><td>老白茶 350g</td><td class="sub">W2211</td><td class="r num">310 饼</td><td class="r"><span class="tag bad">210 天</span></td><td class="r num">44 饼</td><td class="c"><span class="tag warn">时令推一波</span></td></tr>
-            <tr><td>白牡丹 200g</td><td class="sub">W2405</td><td class="r num">186 袋</td><td class="r"><span class="tag ok">58 天</span></td><td class="r num">97 袋</td><td class="c"><span class="tag mute">正常</span></td></tr>
-            <tr><td>滇红金针 250g</td><td class="sub">D2402</td><td class="r num">240 袋</td><td class="r"><span class="tag ok">74 天</span></td><td class="r num">97 袋</td><td class="c"><span class="tag mute">正常</span></td></tr>
-            <tr><td>肉桂（岩茶）500g</td><td class="sub">Y2408</td><td class="r num">96 罐</td><td class="r"><span class="tag warn">38 天</span></td><td class="r num">76 罐</td><td class="c"><span class="tag warn">关注</span></td></tr>
-            <tr><td>陈皮普洱 200g</td><td class="sub">C2305</td><td class="r num">420 罐</td><td class="r"><span class="tag bad">198 天</span></td><td class="r num">63 罐</td><td class="c"><span class="tag bad">考虑搭赠</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="card-h"><h3>压着的钱</h3><span class="hint">按存放时长分</span></div>
-      <div class="card-b">
-        <div class="pbrow"><div class="pbk">0–90 天</div><div class="pbb"><div class="bar"><i style="width:31%"></i></div></div><div class="pbv">2,920 万</div></div>
-        <div class="pbrow"><div class="pbk">90–180 天</div><div class="pbb"><div class="bar"><i style="width:24%"></i></div></div><div class="pbv">2,260 万</div></div>
-        <div class="pbrow"><div class="pbk">180–365 天</div><div class="pbb"><div class="bar r"><i style="width:28%"></i></div></div><div class="pbv">2,640 万</div></div>
-        <div class="pbrow"><div class="pbk">一年以上</div><div class="pbb"><div class="bar r"><i style="width:13%"></i></div></div><div class="pbv">1,220 万</div></div>
-        <div class="pbnote">超过一年的部分，每一万块每月继续吃掉 <b>约 60 元</b> 的仓储与资金成本。</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="view" id="v-flavor">
-  <div class="page-head">
-    <h2>风味掌柜</h2>
-    <div class="sub">管口感 · 每一批喝起来是不是一个味道</div>
-    <div class="acts"><button class="btn">导出审评记录</button><button class="btn primary">＋ 录入审评</button></div>
-  </div>
-
-  <div class="judge">
-    <div class="judge-ico">🍵</div>
-    <div class="judge-body">
-      <div class="judge-k">掌柜判断 <span>今早 6:20 生成</span></div>
-      <div class="judge-say">B2311 这批与基准差 <b>4.7%</b>，出口单暂不能发；拼配加 <b>12% 的 B2305</b> 可拉回。</div>
-      <div class="judge-why">依据：本批水浸出物偏低、滋味厚度比基准薄一档，客户能喝出"比上次淡"。补 B2305 后成本每斤只多 <b>¥3.4</b>，改完仍赶得上本周五柜期。</div>
-    </div>
-    <div class="judge-act">
-      <button class="btn primary">采纳拼配方案</button>
-      <button class="btn">看审评详情</button>
-    </div>
-  </div>
-
-  <div class="grid g-kpi" style="margin-bottom:16px;">
-    <div class="kpi"><div class="k">在库批次</div><div class="v">148 <small>个</small></div><div class="d flat">覆盖 62 个品项</div></div>
-    <div class="kpi"><div class="k">本月审评</div><div class="v">36 <small>批</small></div><div class="d up">已全部入库</div></div>
-    <div class="kpi"><div class="k">偏差超限</div><div class="v">3 <small>批</small></div><div class="d down">1 批已影响出货</div></div>
-    <div class="kpi"><div class="k">口感一致率</div><div class="v">97.3 <small>%</small></div><div class="d up">▲ 1.2pt 环比</div></div>
-    <div class="kpi"><div class="k">出口批次</div><div class="v">12 <small>批</small></div><div class="d flat">全部留样三年</div></div>
-  </div>
-
-  <div class="grid g-2-1" style="margin-bottom:16px;">
-    <div class="card">
-      <div class="card-h"><h3>本批偏差明细</h3><span class="hint">对照该品基准档</span></div>
-      <div class="tbl-wrap">
-        <table class="tbl">
-          <thead><tr><th>批次</th><th>品名</th><th>审评日期</th><th class="r">与基准差</th><th class="c">状态</th><th class="c">建议</th></tr></thead>
-          <tbody>
-            <tr><td class="num">B2311</td><td>古树晒红 357g</td><td class="sub">11-17</td><td class="r"><span class="tag bad">4.7%</span></td><td class="c"><span class="tag warn">出口暂缓</span></td><td class="c"><button class="btn sm">拼配调回</button></td></tr>
-            <tr><td class="num">W2411</td><td>白牡丹 200g</td><td class="sub">11-16</td><td class="r"><span class="tag warn">3.2%</span></td><td class="c"><span class="tag mute">观察</span></td><td class="c"><span class="sub">下批再看</span></td></tr>
-            <tr><td class="num">D2410</td><td>滇红金针 250g</td><td class="sub">11-15</td><td class="r"><span class="tag ok">1.4%</span></td><td class="c"><span class="tag ok">正常</span></td><td class="c"><span class="sub">—</span></td></tr>
-            <tr><td class="num">L0411</td><td>明前龙井 250g</td><td class="sub">11-14</td><td class="r"><span class="tag ok">0.8%</span></td><td class="c"><span class="tag ok">正常</span></td><td class="c"><span class="sub">—</span></td></tr>
-            <tr><td class="num">Y2409</td><td>肉桂（岩茶）500g</td><td class="sub">11-13</td><td class="r"><span class="tag ok">1.9%</span></td><td class="c"><span class="tag ok">正常</span></td><td class="c"><span class="sub">—</span></td></tr>
-            <tr><td class="num">C2306</td><td>陈皮普洱 200g</td><td class="sub">11-12</td><td class="r"><span class="tag warn">3.6%</span></td><td class="c"><span class="tag mute">观察</span></td><td class="c"><span class="sub">下批再看</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="card-h"><h3>B2311 拼配建议</h3><span class="hint">加 B2305 后</span></div>
-      <div class="card-b">
-        <div class="fbrow"><div class="fbk">香气</div><div class="fbb"><i style="width:88%"></i></div><div class="fbv">88</div></div>
-        <div class="fbrow"><div class="fbk">滋味厚度</div><div class="fbb"><i style="width:74%"></i></div><div class="fbv">74</div></div>
-        <div class="fbrow"><div class="fbk">汤色</div><div class="fbb"><i style="width:91%"></i></div><div class="fbv">91</div></div>
-        <div class="fbrow"><div class="fbk">回甘</div><div class="fbb"><i style="width:82%"></i></div><div class="fbv">82</div></div>
-        <div class="fbrow"><div class="fbk">耐泡度</div><div class="fbb"><i style="width:79%"></i></div><div class="fbv">79</div></div>
-        <div class="fbnote">综合分 <b>82.8</b>，回到基准档 <b>82.5</b> 以上。成本每斤 <b>+¥3.4</b>。</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="card">
-    <div class="card-h"><h3>口感账 · 这家店的定盘星</h3><span class="hint">每个品项都有一份基准，新批次都拿它比</span></div>
-    <div class="card-b">
-      <div class="ledger">
-        <div class="lg-item"><div class="lg-k">古树晒红</div><div class="lg-v">基准 82.5</div><div class="lg-n">已比 24 批</div></div>
-        <div class="lg-item"><div class="lg-k">白牡丹</div><div class="lg-v">基准 79.0</div><div class="lg-n">已比 31 批</div></div>
-        <div class="lg-item"><div class="lg-k">明前龙井</div><div class="lg-v">基准 86.2</div><div class="lg-n">已比 18 批</div></div>
-        <div class="lg-item"><div class="lg-k">滇红金针</div><div class="lg-v">基准 84.1</div><div class="lg-n">已比 22 批</div></div>
-        <div class="lg-item"><div class="lg-k">肉桂岩茶</div><div class="lg-v">基准 80.6</div><div class="lg-n">已比 15 批</div></div>
-      </div>
-      <div class="lg-note">师傅请假、换人、换拼配师，都拿这本账比。比出来的不是数字，是"客户下次买到的还是这个味"。</div>
-    </div>
-  </div>
-</section>
-
-
-<section class="view" id="v-trace">
-  <div class="page-head">
-    <h2>验货掌柜</h2>
-    <div class="sub">管信任 · 客户扫一下，这批茶的底细全在眼前</div>
-    <div class="acts"><button class="btn">批量生成码</button><button class="btn primary">＋ 建批次档案</button></div>
-  </div>
-
-  <div class="judge">
-    <div class="judge-ico">🔍</div>
-    <div class="judge-body">
-      <div class="judge-k">掌柜判断 <span>今早 8:00 生成</span></div>
-      <div class="judge-say">扫码客户回头率高出 <b>31%</b>，但这门生意卡在 <b>37 个批次没建档</b>——进商超过不了审。</div>
-      <div class="judge-why">依据：本月扫码 4,860 次，扫过码的客户客单价高 <b>¥180</b>。缺档批次里有 6 个正是下季度商超入场要用的品项。</div>
-    </div>
-    <div class="judge-act">
-      <button class="btn primary">先补这 6 个</button>
-      <button class="btn">看全部缺档</button>
-    </div>
-  </div>
-
-  <div class="grid g-kpi" style="margin-bottom:16px;">
-    <div class="kpi"><div class="k">已建档批次</div><div class="v">111 <small>/ 148</small></div><div class="d warn">缺 37 个</div></div>
-    <div class="kpi"><div class="k">本月扫码</div><div class="v">4,860 <small>次</small></div><div class="d up">▲ 22.4% 环比</div></div>
-    <div class="kpi"><div class="k">扫码客户复购率</div><div class="v">68.2 <small>%</small></div><div class="d up">比未扫码高 31%</div></div>
-    <div class="kpi"><div class="k">检测报告在库</div><div class="v">286 <small>份</small></div><div class="d flat">含农残 148 份</div></div>
-    <div class="kpi"><div class="k">客单价差</div><div class="v">+¥180</div><div class="d up">扫码客户更高</div></div>
-  </div>
-
-  <div class="grid g-2-1" style="margin-bottom:16px;">
-    <div class="card">
-      <div class="card-h"><h3>建档进度</h3><span class="hint">111 / 148 · 75%</span></div>
-      <div class="card-b">
-        <div class="bar" style="height:10px;margin-bottom:18px;"><i style="width:75%"></i></div>
-        <div class="tbl-wrap">
-          <table class="tbl">
-            <thead><tr><th>缺档批次</th><th>品名</th><th class="c">用途</th><th class="c">卡在哪儿</th><th class="c">操作</th></tr></thead>
-            <tbody>
-              <tr><td class="num">B2311</td><td>古树晒红 357g</td><td class="c"><span class="tag bad">商超入场</span></td><td class="c sub">缺农残报告</td><td class="c"><button class="btn sm">补录</button></td></tr>
-              <tr><td class="num">W2411</td><td>白牡丹 200g</td><td class="c"><span class="tag bad">商超入场</span></td><td class="c sub">缺产地证明</td><td class="c"><button class="btn sm">补录</button></td></tr>
-              <tr><td class="num">D2410</td><td>滇红金针 250g</td><td class="c"><span class="tag warn">外贸</span></td><td class="c sub">缺检测原件</td><td class="c"><button class="btn sm">补录</button></td></tr>
-              <tr><td class="num">L0411</td><td>明前龙井 250g</td><td class="c"><span class="tag bad">商超入场</span></td><td class="c sub">缺采收日期</td><td class="c"><button class="btn sm">补录</button></td></tr>
-              <tr><td class="num">Y2409</td><td>肉桂（岩茶）500g</td><td class="c"><span class="tag warn">团购</span></td><td class="c sub">缺工艺记录</td><td class="c"><button class="btn sm">补录</button></td></tr>
-              <tr><td class="num">C2306</td><td>陈皮普洱 200g</td><td class="c"><span class="tag bad">商超入场</span></td><td class="c sub">缺二氧化硫检测</td><td class="c"><button class="btn sm">补录</button></td></tr>
-            </tbody>
-          </table>
+    <!-- ==================== 工作台 ==================== -->
+    <section class="view on" id="v-home">
+      <div class="page-head">
+        <div>
+          <h1 class="greet">东家，下午好。</h1>
+          <p class="sub" id="homeRoleSub">当前身份：茶养师 · 个人创业者</p>
+        </div>
+        <div class="acts">
+          <button class="btn" id="roleHintBtn" data-toast="可在左侧切换身份：茶养师 / 门店老板 / 茶企老板；一人可兼任多个身份">当前：茶养师</button>
+          <button class="btn primary" id="openPalette"><svg class="ic"><use href="#i-spark"/></svg>一句话吩咐</button>
         </div>
       </div>
-    </div>
 
-    <div class="card">
-      <div class="card-h"><h3>客户扫到的是什么</h3><span class="hint">手机屏示意</span></div>
-      <div class="card-b" style="display:flex;justify-content:center;">
-        <div class="phone">
-          <div class="phone-top"></div>
-          <div class="phone-scr">
-            <div class="ph-brand">启橙茶业</div>
-            <div class="ph-title">古树晒红 357g</div>
-            <div class="ph-batch">批次 B2311 · 2026 年春</div>
-            <div class="ph-row"><span>产地</span><b>云南勐库 冰岛五寨</b></div>
-            <div class="ph-row"><span>采收</span><b>2026-04-12</b></div>
-            <div class="ph-row"><span>检测</span><b class="ok">农残 48 项 未检出</b></div>
-            <div class="ph-row"><span>冲泡</span><b>95℃ · 5 泡仍有余味</b></div>
-            <div class="ph-row"><span>存放</span><b>常温避光，三年内最佳</b></div>
-            <div class="ph-btn">看检测报告</div>
-            <div class="ph-btn ghost">买同款</div>
+      <div class="cmd-hero">
+        <div class="ch-left">
+          <span class="eyebrow">让每一个懂茶的人，都拥有一支自己的 AI 团队</span>
+          <h2>今天想办成哪件事？</h2>
+          <form class="cmd-bar" id="homeCmd">
+            <input id="homeCmdInput" placeholder="比如：帮我用这张照片做一张春节茶礼海报" autocomplete="off">
+            <button type="submit">吩咐<svg class="ic"><use href="#i-send"/></svg></button>
+          </form>
+          <div class="cmd-tools">
+            <input type="file" id="fileInput" accept="image/*,.pdf,.doc,.docx,.xlsx,.txt" hidden>
+            <button type="button" id="attachImageBtn"><svg class="ic"><use href="#i-image"/></svg>上传图片</button>
+            <button type="button" id="attachFileBtn"><svg class="ic"><use href="#i-folder"/></svg>上传文件</button>
+            <button type="button" id="voiceBtnTop"><svg class="ic"><use href="#i-leaf"/></svg>语音吩咐</button>
+            <div class="attach-chips" id="attachChips"></div>
+          </div>
+          <div class="cmd-chips">
+            <button data-work-open="painter:poster">做一张春节茶礼海报</button>
+            <button data-task-id="t02">用所选图做视频</button>
+            <button data-work-open="guard:audit">审核这段宣传文案</button>
+          </div>
+        </div>
+        <div class="ch-right">
+          <div class="ch-badge"><span class="pulse-dot"></span>茶品档案已读取 · 云岫白茶</div>
+          <div class="ch-tea"><img src="assets/tea-photos/tin.jpg" alt=""><div><b>云岫 · 福鼎白茶</b><small>2024 · 一级 · 100g · 档案 92%</small><span class="pill done">已授权</span></div></div>
+          <div class="ch-quote">“从选茶品到下载成片，一条任务在同一个工作台里走通。”</div>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <h3>九件常用工作</h3>
+        <span class="sec-sub">点一下，直接带着茶品和要求开始</span>
+        <span class="sec-line"></span>
+        <span class="role-tip" id="roleTip"></span>
+      </div>
+
+      <div class="outcome-grid" id="roleTasks"></div>
+
+      <div class="sec-head">
+        <h3>茶品影像精选</h3>
+        <span class="sec-sub">实拍参考与创作样图 · 点击查看大图</span>
+        <span class="sec-line"></span><a class="link-btn" target="_blank" rel="noopener" href="credits.html">摄影署名</a>
+        <button class="link-btn" data-v="works">全部作品 <svg class="ic"><use href="#i-arrow"/></svg></button>
+      </div>
+      <div class="recent-strip">
+<button class="recent-item" data-zoom="assets/tea-photos/box.jpg"><div class="ri-media"><img src="assets/tea-photos/box.jpg" alt="神农元申 · 黑金礼盒"><span class="ri-tag">AI 场景样图</span></div><b>神农元申 · 黑金礼盒</b><small>查看大图 ↗</small></button>
+<button class="recent-item" data-zoom="assets/tea-photos/cake.jpg"><div class="ri-media"><img src="assets/tea-photos/cake.jpg" alt="普洱饼茶 · 饼面纹理"><span class="ri-tag">紧压茶实拍</span></div><b>普洱饼茶 · 饼面纹理</b><small>查看大图 ↗</small></button>
+<button class="recent-item" data-zoom="assets/tea-photos/glass.jpg"><div class="ri-media"><img src="assets/tea-photos/glass.jpg" alt="龙井 · 杯中舒展"><span class="ri-tag">冲泡实拍</span></div><b>龙井 · 杯中舒展</b><small>查看大图 ↗</small></button>
+<button class="recent-item" data-zoom="assets/tea-photos/mountain.jpg"><div class="ri-media"><img src="assets/tea-photos/mountain.jpg" alt="台湾高山茶 · 罐装设计"><span class="ri-tag">包装实拍</span></div><b>台湾高山茶 · 罐装设计</b><small>查看大图 ↗</small></button>
+      </div><div class="quick-edit"><span>继续创作</span><button class="btn sm" data-work-open="painter:image">商品图</button><button class="btn sm" data-work-open="director:video">带货视频</button><button class="btn sm" data-work-open="writer:moments">朋友圈</button><button class="btn sm" data-work-open="painter:poster">海报</button></div>
+
+      <div class="home-two">
+        <div class="card">
+          <div class="card-h"><h3>待我确认</h3><span class="hint">3 件 · 可直接处理</span></div>
+          <div class="card-b todo-list">
+            <div class="todo"><span class="num">1</span><div><b>春节主图 · 4 选 1</b><small>丹青画师 · 4 张候选 · 已保留真实包装</small></div><button class="btn sm primary" data-work-open="painter:image">去选图</button></div>
+            <div class="todo"><span class="num">2</span><div><b>直播稿 · 最终确认</b><small>文案先生 · 约 20 分钟 · 已排期</small></div><button class="btn sm" data-work-open="writer:live">去审稿</button></div>
+            <div class="todo"><span class="num">3</span><div><b>客户回访 · 3 位高意向</b><small>生意军师 · 仅显示已授权客户</small></div><button class="btn sm" data-work-open="strategist:sell">去回访</button></div>
+          </div>
+        </div>
+        <details class="card brief-card">
+          <summary><div><h3>经营简报</h3><small>默认收起 · 有真实经营数据后再展开</small></div><span class="summary-arrow">展开 ⌄</span></summary>
+          <div class="card-b" id="briefBody"></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ==================== 全部工作坊 ==================== -->
+    <section class="view" id="v-products">
+      <div class="ws-head"><div><span class="eyebrow">我的商品</span><h3>按商品独立存档 · 授权逐项核验</h3><p>每个商品独立编号与版本；人工修改会另存版本；授权按 存档 / 用图 / 衍生创作 / 文案 / 对外发布 分别记录。</p></div><div class="ws-actions"><button class="btn sm" data-products-refresh>刷新</button><button class="btn sm primary" data-upload-cta>新建商品（上传包装照）</button></div></div>
+      <div id="productsBox" class="pcards"></div>
+    </section>
+    <section class="view" id="v-tasks">
+      <div class="ws-head"><div><span class="eyebrow">我的任务</span><h3>任务编号 ↔ 商品 ↔ 结果</h3><p>任务提交即绑定账号、商品与商品版本；切换商品不改变原任务归属；断网或刷新后先查原任务，不重复提交计费。</p></div><div class="ws-actions"><button class="btn sm" data-tasks-refresh>刷新任务</button></div></div>
+      <div id="tasksBox" class="pcards"></div>
+    </section>
+    <section class="view" id="v-workshops">
+      <div class="page-head">
+        <div><h2>全部工作坊</h2><p class="sub">5 个工坊 · 26 项专业能力 · 选一件您想办的事</p></div>
+        <div class="acts"><button class="btn" data-toast="选一件您想办的事：先看工坊，再点任务；状态按实际显示，未接入的部分会明确标注">使用说明</button></div>
+      </div>
+      <div class="ws-tools">
+        <div class="ws-search"><svg class="ic"><use href="#i-search"/></svg><input id="wsSearch" placeholder="搜任务：回访、茶会、库存、海报、审核…" autocomplete="off"></div>
+        <div class="ws-recent" id="wsRecent"></div>
+      </div>
+      <div id="wsFavWrap"></div>
+      <div id="workshopList"></div>
+    </section>
+
+    <!-- ==================== 统一工作台 ==================== -->
+    <section class="view" id="v-work">
+      <div class="chat-shell" id="chatShell">
+        <main class="chat-main">
+          <div class="chat-head">
+            <button class="chat-back" id="workBackHome">← <span>工作台</span></button>
+            <div class="chat-agent"><img id="wrAvatar" src="assets/r1.jpg" alt=""><div><b id="workTitle">大掌柜</b><small id="workSub">统筹调度 · 一句话办事</small></div></div>
+            <button class="workspace-toggle" id="workspaceToggle">展开作品台</button>
+          </div>
+          <div class="chat-scroll" id="workFeed"></div>
+          <div class="composer-area">
+            <div class="current-product" id="currentProduct"></div>
+            <form class="composer" id="workForm" autocomplete="off">
+              <button type="button" class="composer-attach" id="composerAttach" title="上传图片或文件"><svg class="ic"><use href="#i-plus"/></svg></button>
+              <textarea id="workInput" rows="2" placeholder="继续交代，比如：用第二张做视频"></textarea>
+              <button class="send-btn" type="submit">发送</button>
+            </form>
+            <p class="composer-hint">原话与附件保留 · 复杂设置折叠 · Enter 发送</p>
+          </div>
+        </main>
+        <aside class="workspace-panel" id="workspacePanel" aria-label="作品台">
+          <div class="panel-head"><div><b>作品台</b><small>当前任务 · 版本与批量操作</small></div><button id="panelCollapse">收起</button></div>
+          <div class="panel-body" id="panelBody"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 我的茶馆 ==================== -->
+    <section class="view" id="v-house">
+      <div class="page-head">
+        <div><h2>我的茶馆</h2><p class="sub">您的茶品、品牌、客户与作品，只为您所用 · 越用，越懂您的生意</p></div>
+        <div class="acts"><button class="btn" data-toast="已导出茶馆档案">导出档案</button><button class="btn primary" data-toast="已进入编辑模式">编辑资料</button></div>
+      </div>
+      <div class="house-banner">
+        <div class="hb-left">
+          <img src="assets/r1.jpg" alt="大掌柜" class="hb-ava">
+          <div class="hb-info"><span class="eyebrow">福州 · 有间茶馆 · 已认证</span><h2>有间茶馆</h2><p>账号主体：启橙茶业　|　品牌：云岫 · 山间一盏　|　门店：福州 · 有间茶馆</p><div class="hb-tags"><span>茶品 1 款</span><span>品牌资产 1 套</span><span>会员 1,284 位</span><span>作品 24 件</span></div></div>
+        </div>
+        <div class="hb-right"><div class="ring"><b>86%</b><span>档案完整度</span></div><p>完善品牌与客户档案后，伙计们会更懂您的生意。</p></div>
+      </div>
+      <div class="asset-grid">
+        <div class="card">
+          <div class="card-h"><h3>我的茶品</h3><span class="hint">1 款 · 档案 92%</span><button class="link-btn" data-toast="已打开茶品档案">管理 →</button></div>
+          <div class="card-b product-row"><img src="assets/tea-photos/desk.jpg" alt=""><div><b>云岫 · 福鼎白茶</b><small>2024 · 一级 · 净含量 100g</small><p class="price">零售价 ¥198　<em>供货价 ¥128</em></p><div class="tag-row"><span>真实包装</span><span>检测报告已存</span><span>可推广</span></div></div></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>我的品牌</h3><span class="hint">1 套</span><button class="link-btn" data-toast="已打开品牌资料">管理 →</button></div>
+          <div class="card-b brand-row"><div class="brand-swatch"><i></i><i></i><i></i><i></i></div><b>云岫 · 山间一盏</b><p>“把山间清晨的一盏茶，留给慢慢坐下来的人。”</p><small>视觉风格：东方、克制、暖金与深绿</small></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>我的客户</h3><span class="hint">1,284 位会员</span><button class="link-btn" data-toast="已打开客户档案">管理 →</button></div>
+          <div class="card-b stat-grid"><div><b>1,284</b><span>会员总数</span></div><div><b>38.4%</b><span>复购率</span></div><div><b>24</b><span>本周待回访</span></div><div><b>3.86<small>万</small></b><span>客单累计</span></div></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>我的团队</h3><span class="hint">AI 伙计 6 位 + 成员 3 位</span><button class="link-btn" data-v="chief">调度 →</button></div>
+          <div class="card-b team-row">
+            <div class="ai-faces"><img src="assets/r0.jpg"><img src="assets/r8.jpg"><img src="assets/r7.jpg"><img src="assets/r9.jpg"><img src="assets/r2.jpg"><img src="assets/r3.jpg"></div>
+            <div><b>六位伙计全天在岗</b><p>丹青画师 · 茶影导演 · 文案先生 · 生意军师 · 茶养先生 · 把关掌柜</p><small>本月共完成 186 项工作 · 一次通过率 96%</small></div>
           </div>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="card">
-    <div class="card-h"><h3>扫码数据 · 近 30 天</h3><span class="hint">哪个品项最受欢迎，客户最关心什么</span></div>
-    <div class="card-b">
-      <div class="tbl-wrap">
-        <table class="tbl">
-          <thead><tr><th>品项</th><th class="r">扫码次数</th><th class="r">平均停留</th><th class="c">最常看</th><th class="r">扫码后购买</th></tr></thead>
-          <tbody>
-            <tr><td>古树晒红 357g</td><td class="r num">1,284</td><td class="r num">42 秒</td><td class="c"><span class="tag info">检测报告</span></td><td class="r num">372 单</td></tr>
-            <tr><td>白牡丹 200g</td><td class="r num">986</td><td class="r num">35 秒</td><td class="c"><span class="tag info">产地</span></td><td class="r num">241 单</td></tr>
-            <tr><td>明前龙井 250g</td><td class="r num">842</td><td class="r num">51 秒</td><td class="c"><span class="tag info">采收日期</span></td><td class="r num">288 单</td></tr>
-            <tr><td>滇红金针 250g</td><td class="r num">627</td><td class="r num">29 秒</td><td class="c"><span class="tag info">冲泡方法</span></td><td class="r num">164 单</td></tr>
-            <tr><td>肉桂（岩茶）500g</td><td class="r num">518</td><td class="r num">38 秒</td><td class="c"><span class="tag info">工艺</span></td><td class="r num">137 单</td></tr>
-          </tbody>
-        </table>
+    <!-- ==================== 作品台 ==================== -->
+    <section class="view" id="v-works">
+      <div class="page-head">
+        <div><h2>作品台</h2><p class="sub">创作样例与茶品摄影参考 · 个人产出见「我的任务」 · <a href="credits.html" target="_blank" rel="noopener">摄影署名</a></p></div>
+        <div class="acts"><button class="btn" data-toast="已按时间筛选">最近更新</button><button class="btn primary" data-toast="已导出作品清单">导出清单</button></div>
       </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="view" id="v-check">
-  <div class="page-head">
-    <h2>把关掌柜</h2>
-    <div class="sub">管不出事 · 发出去之前，先过他这一关</div>
-    <div class="acts"><button class="btn">导出记录</button><button class="btn primary">批量送审</button></div>
-  </div>
-
-  <div class="judge">
-    <div class="judge-ico">🛡</div>
-    <div class="judge-body">
-      <div class="judge-k">掌柜判断 <span>今早 6:00 生成</span></div>
-      <div class="judge-say">昨天 286 条里拦下 <b>9 条</b>，其中 <b>2 条会招事</b>：一条写"降三高"，一条写"古树纯料·绝无拼配"。</div>
-      <div class="judge-why">依据：前者属功效宣称，食品广告不得使用；后者是无法举证的绝对化用语，打假人专挑这类。九条都已给出改好的版本，等您点头即可发布。</div>
-    </div>
-    <div class="judge-act">
-      <button class="btn primary">全部采纳改稿</button>
-      <button class="btn">逐条看</button>
-    </div>
-  </div>
-
-  <div class="grid g-kpi" style="margin-bottom:16px;">
-    <div class="kpi"><div class="k">本月巡查</div><div class="v">6,240 <small>条</small></div><div class="d flat">含图文 · 视频 · 口播</div></div>
-    <div class="kpi"><div class="k">拦下待改</div><div class="v">9 <small>条</small></div><div class="d down">2 条高风险</div></div>
-    <div class="kpi"><div class="k">本月拦截率</div><div class="v">1.14 <small>%</small></div><div class="d down">▼ 0.3pt 环比</div></div>
-    <div class="kpi"><div class="k">已满半年无事故</div><div class="v">184 <small>天</small></div><div class="d up">上次处罚 2026-05</div></div>
-    <div class="kpi"><div class="k">在用口径库</div><div class="v">42 <small>条</small></div><div class="d flat">可说的话 · 已定型</div></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px;">
-    <div class="card-h"><h3>待您定的 9 条</h3><span class="hint">红色两条建议今天就改</span></div>
-    <div class="tbl-wrap">
-      <table class="tbl">
-        <thead><tr><th class="c">等级</th><th>内容摘要</th><th>踩线的地方</th><th>改好的版本</th><th class="c">操作</th></tr></thead>
-        <tbody>
-          <tr>
-            <td class="c"><span class="tag bad">高</span></td>
-            <td>短视频脚本 · 主播口播："这款茶能降三高，天天喝身体好"</td>
-            <td class="sub">功效宣称（食品禁用）</td>
-            <td class="sub">"这款茶喝着顺口，天凉了来一杯暖暖手"</td>
-            <td class="c"><button class="btn sm">采纳</button></td>
-          </tr>
-          <tr>
-            <td class="c"><span class="tag bad">高</span></td>
-            <td>详情页标题："古树纯料 · 绝无拼配"</td>
-            <td class="sub">绝对化用语，无法举证</td>
-            <td class="sub">"古树单株为主，工艺上做了一点点调和"</td>
-            <td class="c"><button class="btn sm">采纳</button></td>
-          </tr>
-          <tr>
-            <td class="c"><span class="tag warn">中</span></td>
-            <td>朋友圈文案："全网最低价，别人都做不到"</td>
-            <td class="sub">极限用语（"最低"）</td>
-            <td class="sub">"这一批的量，给到了实在价"</td>
-            <td class="c"><button class="btn sm">采纳</button></td>
-          </tr>
-          <tr>
-            <td class="c"><span class="tag warn">中</span></td>
-            <td>直播话术："喝了这个，晚上睡得香"</td>
-            <td class="sub">见效暗示</td>
-            <td class="sub">"这款性子温和，晚上喝着不闹人"</td>
-            <td class="c"><button class="btn sm">采纳</button></td>
-          </tr>
-          <tr>
-            <td class="c"><span class="tag warn">中</span></td>
-            <td>图文："有机茶园，全程零农药"</td>
-            <td class="sub">无认证不得用"有机"</td>
-            <td class="sub">"茶园按绿色标准管，每批都送检出报告"</td>
-            <td class="c"><button class="btn sm">采纳</button></td>
-          </tr>
-          <tr>
-            <td class="c"><span class="tag info">低</span></td>
-            <td>海报文案："国礼品质，值得拥有"</td>
-            <td class="sub">暗示官方背书</td>
-            <td class="sub">"拿得出手的一份茶礼"</td>
-            <td class="c"><button class="btn sm">采纳</button></td>
-          </tr>
-          <tr>
-            <td class="c"><span class="tag info">低</span></td>
-            <td>商品副标题："百年古树 · 树龄超 300 年"</td>
-            <td class="sub">树龄需可溯，缺证据</td>
-            <td class="sub">"出自冰岛五寨老茶园（附产地证明）"</td>
-            <td class="c"><button class="btn sm">采纳</button></td>
-          </tr>
-          <tr>
-            <td class="c"><span class="tag info">低</span></td>
-            <td>短视频字幕："送礼首选，无人不爱"</td>
-            <td class="sub">绝对化表达</td>
-            <td class="sub">"过节送人，稳妥又不失体面"</td>
-            <td class="c"><button class="btn sm">采纳</button></td>
-          </tr>
-          <tr>
-            <td class="c"><span class="tag info">低</span></td>
-            <td>评论回复："我们的茶比某某家的好喝多了"</td>
-            <td class="sub">贬低同行</td>
-            <td class="sub">"各有各的路子，您喜欢就好"</td>
-            <td class="c"><button class="btn sm">采纳</button></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <div class="grid g-2">
-    <div class="card">
-      <div class="card-h"><h3>可说的话 · 口径库</h3><span class="hint">42 条定型话术，谁写都是这个调子</span></div>
-      <div class="card-b">
-        <div class="kp-row"><div class="kp-k">讲产地</div><div class="kp-v">"这片园子在勐库冰岛五寨，海拔一千八，采的是春天的头一茬。"</div></div>
-        <div class="kp-row"><div class="kp-k">讲口感</div><div class="kp-v">"入口甜，回甘来得快，五泡之后还有味。"</div></div>
-        <div class="kp-row"><div class="kp-k">讲检测</div><div class="kp-v">"每一批都送检，报告跟着货走，扫码就能看。"</div></div>
-        <div class="kp-row"><div class="kp-k">讲存放</div><div class="kp-v">"常温避光放着，三年之内是最好的时候。"</div></div>
-        <div class="kp-row"><div class="kp-k">讲送礼</div><div class="kp-v">"包装拿得出手，价签也写明白，送人不寒酸也不夸张。"</div></div>
+      <div class="filter-row" id="worksFilter">
+        <button class="on" data-filter="all">全部 8</button><button data-filter="image">图片 4</button><button data-filter="video">视频 1</button><button data-filter="text">文案 2</button><button data-filter="bundle">成果包 1</button>
       </div>
-    </div>
-
-    <div class="card">
-      <div class="card-h"><h3>近半年拦下的雷</h3><span class="hint">按类型</span></div>
-      <div class="card-b">
-        <div class="pbrow"><div class="pbk">功效宣称</div><div class="pbb"><div class="bar r"><i style="width:78%"></i></div></div><div class="pbv">27 条</div></div>
-        <div class="pbrow"><div class="pbk">极限用语</div><div class="pbb"><div class="bar r"><i style="width:52%"></i></div></div><div class="pbv">18 条</div></div>
-        <div class="pbrow"><div class="pbk">虚假举证</div><div class="pbb"><div class="bar r"><i style="width:38%"></i></div></div><div class="pbv">13 条</div></div>
-        <div class="pbrow"><div class="pbk">贬低同行</div><div class="pbb"><div class="bar r"><i style="width:20%"></i></div></div><div class="pbv">7 条</div></div>
-        <div class="pbrow"><div class="pbk">其他</div><div class="pbb"><div class="bar"><i style="width:17%"></i></div></div><div class="pbv">6 条</div></div>
-        <div class="pbnote">这 71 条若没拦住，按同类案子看，一条最少赔 <b>3 至 5 万</b>，还不算下架和罚款。</div>
+      <div class="works-grid" id="worksGrid">
+<article class="wcard" data-kind="image"><div class="w-media" data-zoom="assets/tea-photos/green.jpg"><img src="assets/tea-photos/green.jpg" alt="龙井 · 扁形干茶"><span class="w-kind">实拍参考</span></div><div class="w-body"><b>龙井 · 扁形干茶</b><small>茶品摄影 · 非客户交付</small><div class="w-foot"><a class="link-btn" target="_blank" rel="noopener" href="credits.html">作者与许可</a><button class="btn sm" data-zoom="assets/tea-photos/green.jpg">预览</button></div></div></article>
+<article class="wcard" data-kind="image"><div class="w-media" data-zoom="assets/tea-photos/wrap.jpg"><img src="assets/tea-photos/wrap.jpg" alt="普洱茶 · 绵纸包装"><span class="w-kind">实拍参考</span></div><div class="w-body"><b>普洱茶 · 绵纸包装</b><small>茶品摄影 · 非客户交付</small><div class="w-foot"><a class="link-btn" target="_blank" rel="noopener" href="credits.html">作者与许可</a><button class="btn sm" data-zoom="assets/tea-photos/wrap.jpg">预览</button></div></div></article>
+        <article class="wcard" data-kind="video"><div class="w-media"><video src="assets/clip.mp4" muted loop autoplay playsinline></video><span class="w-kind">视频</span></div><div class="w-body"><b>冬日茶礼 · 30 秒带货</b><small>茶影导演 · 带货短视频 · 今天 10:15</small><div class="w-foot"><span class="pill done">已过审</span><div class="btn-row"><button class="btn sm" data-toast="已打开预览">预览</button><button class="btn sm" data-toast="已下载">下载</button></div></div></div></article>
+        <article class="wcard" data-kind="text"><div class="w-media paper"><div class="paper-lines"><i></i><i></i><i></i><i></i><i></i></div><p class="paper-text">今年送礼，想送一段坐下来喝茶的时间。</p><span class="w-kind">文案</span></div><div class="w-body"><b>冬日茶礼 · 朋友圈文案</b><small>文案先生 · 今天 08:56</small><div class="w-foot"><span class="pill done">可发布</span><div class="btn-row"><button class="btn sm" data-toast="已打开预览">预览</button><button class="btn sm" data-toast="已复制">复制</button></div></div></div></article>
+        <article class="wcard" data-kind="text"><div class="w-media paper"><div class="paper-lines"><i></i><i></i><i></i></div><p class="paper-text">冬至围炉，先喝一杯，再决定带哪一罐回家。</p><span class="w-kind">文案</span></div><div class="w-body"><b>冬至 · 围炉茶话</b><small>茶养先生 · 茶会主持稿 · 今天 08:10</small><div class="w-foot"><span class="pill done">已交付</span><div class="btn-row"><button class="btn sm" data-toast="已打开预览">预览</button><button class="btn sm" data-toast="已下载">下载</button></div></div></div></article>
+        <article class="wcard" data-kind="bundle"><div class="w-media bundle-cover"><div class="bc-stack"><span>主图 5</span><span>视频 2</span><span>文案 10</span></div><span class="w-kind">成果包</span></div><div class="w-body"><b>《云岫白茶 · 冬日茶礼》营销包</b><small>大掌柜编排 · 4 位伙计协作 · 今天 09:20</small><div class="w-foot"><span class="pill run">执行中</span><div class="btn-row"><button class="btn sm" data-toast="已打开营销包">预览</button><button class="btn sm" data-toast="已下载清单">下载</button></div></div></div></article>
+<article class="wcard" data-kind="image"><div class="w-media" data-zoom="assets/tea-photos/dahong.jpg"><img src="assets/tea-photos/dahong.jpg" alt="大红袍 · 条索细节"><span class="w-kind">实拍参考</span></div><div class="w-body"><b>大红袍 · 条索细节</b><small>茶品摄影 · 非客户交付</small><div class="w-foot"><a class="link-btn" target="_blank" rel="noopener" href="credits.html">作者与许可</a><button class="btn sm" data-zoom="assets/tea-photos/dahong.jpg">预览</button></div></div></article>
+<article class="wcard" data-kind="image"><div class="w-media" data-zoom="assets/tea-photos/tuo.jpg"><img src="assets/tea-photos/tuo.jpg" alt="下关沱茶 · 紧压形态"><span class="w-kind">实拍参考</span></div><div class="w-body"><b>下关沱茶 · 紧压形态</b><small>茶品摄影 · 非客户交付</small><div class="w-foot"><a class="link-btn" target="_blank" rel="noopener" href="credits.html">作者与许可</a><button class="btn sm" data-zoom="assets/tea-photos/tuo.jpg">预览</button></div></div></article>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-
-<section class="view" id="v-cust">
-  <div class="page-head">
-    <h2>识人掌柜</h2>
-    <div class="sub">管客户 · 谁爱喝什么、谁该回来了</div>
-    <div class="acts"><button class="btn">导出名单</button><button class="btn primary">发出唤醒</button></div>
-  </div>
-
-  <div class="judge">
-    <div class="judge-ico">👥</div>
-    <div class="judge-body">
-      <div class="judge-k">掌柜判断 <span>今早 7:10 生成</span></div>
-      <div class="judge-say">6 位经销商三个月没进货，他们去年做了 <b>2,100 万</b>，占经销盘 <b>19%</b>。</div>
-      <div class="judge-why">依据：其中 3 位不是嫌贵——他们抱怨的是"一次要压三千件，卖不完不退"。竞品用小单快补把他们挖走了。话术和补货方案已备好，本周是窗口期。</div>
-    </div>
-    <div class="judge-act">
-      <button class="btn primary">发唤醒方案</button>
-      <button class="btn">看话术</button>
-    </div>
-  </div>
-
-  <div class="grid g-kpi" style="margin-bottom:16px;">
-    <div class="kpi"><div class="k">活跃经销商</div><div class="v">184 <small>家</small></div><div class="d up">▲ 11 家 环比</div></div>
-    <div class="kpi"><div class="k">沉睡 90 天以上</div><div class="v">6 <small>家</small></div><div class="d down">去年贡献 2,100 万</div></div>
-    <div class="kpi"><div class="k">会员总数</div><div class="v">3.86 <small>万</small></div><div class="d up">▲ 4,120 人 本年</div></div>
-    <div class="kpi"><div class="k">该回购到点</div><div class="v">1,284 <small>位</small></div><div class="d flat">按各自周期算的</div></div>
-    <div class="kpi"><div class="k">会员复购率</div><div class="v">43.7 <small>%</small></div><div class="d up">▲ 3.1pt 同比</div></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px;">
-    <div class="card-h"><h3>沉睡经销商</h3><span class="hint">这 6 家最该打电话</span></div>
-    <div class="tbl-wrap">
-      <table class="tbl">
-        <thead><tr><th>经销商</th><th>所在地</th><th class="r">去年进货</th><th class="r">最后进货</th><th>他抱怨什么</th><th class="c">掌柜建议</th></tr></thead>
-        <tbody>
-          <tr><td>张记茶行</td><td class="sub">东莞 · 石龙</td><td class="r num">680 万</td><td class="r sub">2026-07-18</td><td class="sub">嫌压货重，卖不完不让退</td><td class="c"><span class="tag bad">本周必谈</span></td></tr>
-          <tr><td>顺兴茶庄</td><td class="sub">佛山 · 南海</td><td class="r num">524 万</td><td class="r sub">2026-08-02</td><td class="sub">竞品给了一件代发</td><td class="c"><span class="tag bad">本周必谈</span></td></tr>
-          <tr><td>永和茶业</td><td class="sub">深圳 · 宝安</td><td class="r num">396 万</td><td class="r sub">2026-08-20</td><td class="sub">礼盒线价高，卖不动</td><td class="c"><span class="tag warn">补货方案</span></td></tr>
-          <tr><td>汇丰茶行</td><td class="sub">惠州 · 惠城</td><td class="r num">248 万</td><td class="r sub">2026-08-25</td><td class="sub">说账期太长</td><td class="c"><span class="tag warn">谈账期</span></td></tr>
-          <tr><td>华兴商贸</td><td class="sub">中山 · 石岐</td><td class="r num">168 万</td><td class="r sub">2026-09-10</td><td class="sub">转去做别的品类了</td><td class="c"><span class="tag mute">低优先</span></td></tr>
-          <tr><td>南岭茶栈</td><td class="sub">广州 · 荔湾</td><td class="r num">84 万</td><td class="r sub">2026-09-22</td><td class="sub">没有明确原因</td><td class="c"><span class="tag mute">低优先</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <div class="grid g-2">
-    <div class="card">
-      <div class="card-h"><h3>会员口味档案</h3><span class="hint">一人一档 · 列本周该回的</span><span class="more">全部 3.86 万 →</span></div>
-      <div class="tbl-wrap">
-        <table class="tbl">
-          <thead><tr><th>客户</th><th>偏爱</th><th class="r">客单价</th><th class="r">回购周期</th><th class="c">状态</th></tr></thead>
-          <tbody>
-            <tr><td>周慧敏</td><td class="sub">明前龙井 250g，只买春茶</td><td class="r num">¥ 680</td><td class="r num">30 天</td><td class="c"><span class="tag bad">超 14 天</span></td></tr>
-            <tr><td>王德明</td><td class="sub">白牡丹，偏爱醇厚</td><td class="r num">¥ 894</td><td class="r num">45 天</td><td class="c"><span class="tag bad">超 6 天</span></td></tr>
-            <tr><td>林予安</td><td class="sub">古树晒红，一买就两饼</td><td class="r num">¥ 1,560</td><td class="r num">60 天</td><td class="c"><span class="tag warn">3 天后到点</span></td></tr>
-            <tr><td>李慕白</td><td class="sub">老白茶为主，收藏用</td><td class="r num">¥ 1,280</td><td class="r num">90 天</td><td class="c"><span class="tag ok">正常</span></td></tr>
-            <tr><td>陈瑞芳</td><td class="sub">滇红，天凉就加量</td><td class="r num">¥ 420</td><td class="r num">40 天</td><td class="c"><span class="tag warn">5 天后到点</span></td></tr>
-          </tbody>
-        </table>
+    <!-- ==================== 经营账房 ==================== -->
+    <section class="view" id="v-biz">
+      <div class="page-head">
+        <div><h2>企业经营</h2><p class="sub">把生意算清楚，把库存变成现金 · <span class="demo-inline">示例数据，正式使用前请接入真实经营数据</span></p></div>
+        <div class="acts"><button class="btn" data-toast="已导出经营月报">导出月报</button><button class="btn primary" data-toast="已生成今日经营简报">今日简报</button></div>
       </div>
-    </div>
-
-    <div class="card">
-      <div class="card-h"><h3>经销商分层</h3><span class="hint">按年进货额</span></div>
-      <div class="card-b">
-        <div class="pbrow"><div class="pbk">A 类 · 300 万以上</div><div class="pbb"><div class="bar"><i style="width:26%"></i></div></div><div class="pbv">12 家</div></div>
-        <div class="pbrow"><div class="pbk">B 类 · 100–300 万</div><div class="pbb"><div class="bar"><i style="width:44%"></i></div></div><div class="pbv">38 家</div></div>
-        <div class="pbrow"><div class="pbk">C 类 · 30–100 万</div><div class="pbb"><div class="bar"><i style="width:62%"></i></div></div><div class="pbv">74 家</div></div>
-        <div class="pbrow"><div class="pbk">D 类 · 30 万以下</div><div class="pbb"><div class="bar"><i style="width:72%"></i></div></div><div class="pbv">66 家</div></div>
-        <div class="pbnote">A 类 12 家贡献 <b>1.06 亿</b>，占了经销盘近一半。这 12 家，一家都不能松。</div>
+      <div class="kpi-row">
+        <div class="kpi"><div class="kpi-top"><span class="kk">本月销售额</span><span class="kp up">▲ 18.6%</span></div><div class="kv">48.6<small>万</small></div><div class="ks">年度目标 600 万 · 已完成 82%</div><div class="spark"><i style="height:32%"></i><i style="height:44%"></i><i style="height:40%"></i><i style="height:58%"></i><i style="height:54%"></i><i style="height:68%"></i><i style="height:74%"></i><i style="height:82%"></i><i style="height:78%"></i><i style="height:94%"></i></div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">综合毛利率</span><span class="kp up">▲ 2.4pt</span></div><div class="kv">41.2<small>%</small></div><div class="ks">礼品线 46.8% · 口粮线 32.1%</div><div class="spark jade"><i style="height:45%"></i><i style="height:42%"></i><i style="height:50%"></i><i style="height:48%"></i><i style="height:56%"></i><i style="height:52%"></i><i style="height:60%"></i><i style="height:64%"></i><i style="height:62%"></i><i style="height:70%"></i></div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">库存可售天数</span><span class="kp down">▼ 6 天</span></div><div class="kv">62<small>天</small></div><div class="ks">积压货值 18.6 万 · 3 个批次预警</div><div class="spark warn"><i style="height:80%"></i><i style="height:74%"></i><i style="height:68%"></i><i style="height:62%"></i><i style="height:66%"></i><i style="height:58%"></i><i style="height:54%"></i><i style="height:50%"></i><i style="height:46%"></i><i style="height:42%"></i></div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">应收账款</span><span class="kp down">▲ 6 位超 60 天</span></div><div class="kv">18.6<small>万</small></div><div class="ks">占总应收 34% · 建议本周催收</div><div class="spark warn"><i style="height:38%"></i><i style="height:44%"></i><i style="height:40%"></i><i style="height:52%"></i><i style="height:60%"></i><i style="height:56%"></i><i style="height:66%"></i><i style="height:72%"></i><i style="height:78%"></i><i style="height:84%"></i></div></div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="view" id="v-care">
-  <div class="page-head">
-    <h2>茶养掌柜</h2>
-    <div class="sub">管喝什么 · 什么时节喝哪一款</div>
-    <div class="acts"><button class="btn">看历史时令</button><button class="btn primary">发布本季茶单</button></div>
-  </div>
-
-  <div class="judge">
-    <div class="judge-ico">🌿</div>
-    <div class="judge-body">
-      <div class="judge-k">掌柜判断 <span>今早 7:00 生成</span></div>
-      <div class="judge-say">小雪已到。去年这个时令，<b>老白茶</b>卖得比平时快 <b>2.4 倍</b>；库里正好压着 310 饼。</div>
-      <div class="judge-why">依据：这一波推得准，可清掉六成库存，还不用降价——配上时令话术和茶单，直接就能发。压了 210 天的货，等不到第二次这样的机会。</div>
-    </div>
-    <div class="judge-act">
-      <button class="btn primary">发布小雪茶单</button>
-      <button class="btn">看话术</button>
-    </div>
-  </div>
-
-  <div class="grid g-kpi" style="margin-bottom:16px;">
-    <div class="kpi"><div class="k">当前节气</div><div class="v">小雪</div><div class="d flat">11-22 至 12-06</div></div>
-    <div class="kpi"><div class="k">本季在推</div><div class="v">3 <small>款</small></div><div class="d flat">老白茶 · 滇红 · 陈皮普洱</div></div>
-    <div class="kpi"><div class="k">可清库存</div><div class="v">186 <small>饼</small></div><div class="d up">折货值 47 万</div></div>
-    <div class="kpi"><div class="k">时令复购</div><div class="v">2.4 <small>倍</small></div><div class="d up">对比平日</div></div>
-    <div class="kpi"><div class="k">在册偏好</div><div class="v">3.86 <small>万</small></div><div class="d flat">含季节习惯</div></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px;">
-    <div class="card-h"><h3>四时茶单</h3><span class="hint">按节气走，当下高亮</span></div>
-    <div class="card-b">
-      <div class="seasons">
-        <div class="season"><div class="sn">春 · 立春—谷雨</div><div class="st">明前龙井 · 白牡丹</div><div class="sd">新茶上市，主打"尝鲜"</div></div>
-        <div class="season"><div class="sn">夏 · 立夏—大暑</div><div class="st">白牡丹 · 陈皮普洱</div><div class="sd">天热，主打"清爽不闹"</div></div>
-        <div class="season"><div class="sn">秋 · 立秋—霜降</div><div class="st">肉桂岩茶 · 滇红</div><div class="sd">秋燥，主打"温润顺口"</div></div>
-        <div class="season on"><div class="sn">冬 · 立冬—大寒 <span class="now">当前</span></div><div class="st">老白茶 · 滇红 · 陈皮普洱</div><div class="sd">天冷，主打"暖手的一杯"</div></div>
+      <div class="grid-2-1" style="margin-top:16px">
+        <div class="card">
+          <div class="card-h"><h3>近 6 个月销售趋势</h3><span class="hint">单位：万元</span><div class="legend"><span><i class="lg gold"></i>销售额</span><span><i class="lg jade"></i>毛利</span></div></div>
+          <div class="card-b chart-box">
+            <svg viewBox="0 0 620 220" preserveAspectRatio="none" class="big-chart" aria-label="近6个月销售趋势">
+              <defs><linearGradient id="salesGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A464" stop-opacity=".32"/><stop offset="1" stop-color="#C9A464" stop-opacity="0"/></linearGradient></defs>
+              <g class="gridlines"><line x1="0" y1="30" x2="620" y2="30"/><line x1="0" y1="80" x2="620" y2="80"/><line x1="0" y1="130" x2="620" y2="130"/><line x1="0" y1="180" x2="620" y2="180"/></g>
+              <path d="M0 150 C70 140 90 120 124 118 C170 116 180 96 248 100 C310 104 320 76 372 72 C420 68 430 60 496 54 C550 48 580 40 620 28 L620 220 L0 220 Z" fill="url(#salesGrad)"/>
+              <path d="M0 150 C70 140 90 120 124 118 C170 116 180 96 248 100 C310 104 320 76 372 72 C420 68 430 60 496 54 C550 48 580 40 620 28" fill="none" stroke="#C9A464" stroke-width="2.5"/>
+              <path d="M0 182 C70 176 90 164 124 162 C170 160 180 148 248 150 C310 152 320 136 372 132 C420 128 430 124 496 118 C550 112 580 108 620 100" fill="none" stroke="#5FA98A" stroke-width="2" stroke-dasharray="5 4"/>
+              <g fill="#111214" stroke="#E3C88A" stroke-width="2"><circle cx="124" cy="118" r="3.5"/><circle cx="248" cy="100" r="3.5"/><circle cx="372" cy="72" r="3.5"/><circle cx="496" cy="54" r="3.5"/><circle cx="620" cy="28" r="3.5"/></g>
+            </svg>
+            <div class="chart-x"><span>7 月</span><span>8 月</span><span>9 月</span><span>10 月</span><span>11 月</span><span>12 月</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>渠道占比</h3><span class="hint">本月</span></div>
+          <div class="card-b bars-list">
+            <div><span>门店零售</span><div class="bar"><i style="width:78%"></i></div><b>46%</b></div>
+            <div><span>会员复购</span><div class="bar"><i style="width:58%"></i></div><b>28%</b></div>
+            <div><span>企业团购</span><div class="bar"><i style="width:42%"></i></div><b>18%</b></div>
+            <div><span>线上商城</span><div class="bar"><i style="width:24%"></i></div><b>8%</b></div>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-
-  <div class="grid g-2" style="margin-bottom:16px;">
-    <div class="card">
-      <div class="card-h"><h3>本季茶单 · 可清多少</h3><span class="hint">按去年同期推算</span></div>
-      <div class="tbl-wrap">
-        <table class="tbl">
-          <thead><tr><th>茶品</th><th class="r">现有库存</th><th class="r">预计走量</th><th class="r">清掉比例</th><th class="c">建议</th></tr></thead>
-          <tbody>
-            <tr><td>老白茶 350g</td><td class="r num">310 饼</td><td class="r num">186 饼</td><td class="r num">60%</td><td class="c"><span class="tag bad">主推</span></td></tr>
-            <tr><td>陈皮普洱 200g</td><td class="r num">420 罐</td><td class="r num">168 罐</td><td class="r num">40%</td><td class="c"><span class="tag warn">搭配推</span></td></tr>
-            <tr><td>滇红金针 250g</td><td class="r num">240 袋</td><td class="r num">96 袋</td><td class="r num">40%</td><td class="c"><span class="tag warn">搭配推</span></td></tr>
-            <tr><td>白牡丹 200g</td><td class="r num">186 袋</td><td class="r num">42 袋</td><td class="r num">23%</td><td class="c"><span class="tag mute">缓推</span></td></tr>
-          </tbody>
-        </table>
+      <div class="grid-2-1" style="margin-top:16px">
+        <div class="card">
+          <div class="card-h"><h3>库存预警</h3><span class="hint">按紧急程度排序</span><button class="link-btn" data-toast="已打开全部库存">全部库存 →</button></div>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th>商品 / 批次</th><th>库存</th><th>近 30 天动销</th><th>可售天数</th><th>建议</th><th></th></tr></thead>
+            <tbody>
+              <tr><td><b>云岫福鼎白茶 · YX01</b><small>礼盒装 100g</small></td><td>60 罐</td><td>90 罐</td><td><span class="pill warn">20 天</span></td><td>建议补 40 罐</td><td><button class="btn sm" data-toast="已生成补货单">补货</button></td></tr>
+              <tr><td><b>云岫白牡丹 · YX02</b><small>罐装 150g</small></td><td>148 罐</td><td>42 罐</td><td><span class="pill danger">106 天</span></td><td>做清库存活动</td><td><button class="btn sm" data-toast="已生成清库存方案">促销</button></td></tr>
+              <tr><td><b>古树晒红 · YX03</b><small>饼装 357g</small></td><td>14 饼</td><td>68 饼</td><td><span class="pill danger">6 天</span></td><td>本周补 40 饼</td><td><button class="btn sm" data-toast="已生成补货单">补货</button></td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>商品利润 Top 4</h3><span class="hint">本月</span></div>
+          <div class="card-b bars-list">
+            <div><span>云岫白茶 · 礼盒</span><div class="bar"><i style="width:92%"></i></div><b>¥96,420</b></div>
+            <div><span>古树晒红</span><div class="bar"><i style="width:74%"></i></div><b>¥82,180</b></div>
+            <div><span>明前龙井</span><div class="bar"><i style="width:58%"></i></div><b>¥61,600</b></div>
+            <div><span>白牡丹</span><div class="bar"><i style="width:38%"></i></div><b>¥42,300</b></div>
+          </div>
+        </div>
       </div>
-    </div>
-
-    <div class="card">
-      <div class="card-h"><h3>这段话可以直接用</h3><span class="hint">只讲原料 · 场景 · 口感</span></div>
-      <div class="card-b">
-        <div class="kpsay">"天凉了，家里备一点老白茶。放了三年，性子稳，煮一壶能喝一下午。不苦不涩，喝完胃里是暖的。"</div>
-        <div class="kpsay">"办公室吹一天空调，来一泡陈皮普洱。陈皮的香在头一口，普洱在后面托着，不冲不燥。"</div>
-        <div class="kpsay">"滇红适合早上喝，一杯下去人精神。加一点牛奶也搭，不挑人。"</div>
-        <div class="care-note">这一位干的是帮人挑茶、配茶、按时节换茶的活。杯里的东西因人而异，喝得舒服才是正经；日常饮品，不替代药物。</div>
+    </section>
+    <!-- ==================== 茶品选货中心 ==================== -->
+    <section class="view" id="v-collab">
+      <div class="page-head">
+        <div><h2>茶品选货中心</h2><p class="sub">先核验授权，再生成个人推广包 · 按真实订单跟踪发货、退款与结算</p></div>
+        <div class="acts"><button class="btn" data-toast="已打开授权记录">授权记录</button><button class="btn primary" data-toast="已进入选品中心">选品中心</button></div>
       </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="view" id="v-chat">
-  <div class="page-head">
-    <h2>问掌柜</h2>
-    <div class="sub">想问什么直接说，六位掌柜各自答各自的事</div>
-  </div>
-
-  <div class="chat">
-    <div class="chat-head">
-      <div class="chat-ava">✦</div>
-      <div>
-        <div class="chat-name">六位掌柜都在</div>
-        <div class="chat-st">看仓 · 风味 · 验货 · 把关 · 识人 · 茶养</div>
+      <div class="kpi-row">
+        <div class="kpi"><div class="kpi-top"><span class="kk">适用主体</span></div><div class="kv">3<small>类</small></div><div class="ks">茶企 · 门店 · 茶养师共享一套商品池</div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">协作链路</span></div><div class="kv" style="font-size:24px;letter-spacing:0">选品 → 授权</div><div class="ks">生成推广包 → 发布获客 → 成交结算</div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">素材许可</span></div><div class="kv" style="font-size:24px;">按商品授权</div><div class="ks">图 / 视频 / 文案授权范围逐项可见</div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">佣金口径</span></div><div class="kv" style="font-size:24px;">按实付结算</div><div class="ks">退款自动冲回 · 交易与结算可追溯</div></div>
       </div>
-      <span class="chip-live" style="margin-left:auto;"><i></i>在岗</span>
-    </div>
-
-    <div class="chat-box">
-      <div class="msg me"><div class="txt">古树晒红还剩多少？要不要补？</div></div>
-
-      <div class="msg ai">
-        <div class="who">🧾 看仓掌柜</div>
-        <div class="txt">现存 <b>14 饼</b>（批次 B2309）。近 30 天出了 68 饼，日均 2.3 饼，<b>够卖 6 天</b>。<br><br>建议本周补 <b>40 饼</b>。现在补，正好接得上春节前的这一波；再晚，就得等下一批料下来。</div>
-        <div class="shot">依据：11-19 库存快照 · 近 30 天出库 68 单</div>
+      <div class="card flow-card" style="margin-top:16px">
+        <div class="card-h"><h3>一张图看懂茶掌柜生态</h3><span class="hint">产品、品牌、供应链 → AI 营销与服务 → 茶养师 / 门店 → 消费者</span></div>
+        <div class="card-b flow">
+          <div class="flow-node"><span class="fn-ico"><svg class="ic"><use href="#i-house"/></svg></span><b>合作茶企</b><small>产品 · 品牌 · 供应链</small></div>
+          <span class="flow-arrow"><svg class="ic"><use href="#i-arrow"/></svg></span>
+          <div class="flow-node center"><span class="fn-ico gold"><svg class="ic"><use href="#i-spark"/></svg></span><b>茶掌柜平台</b><small>选品 · 授权 · AI 营销 · 结算</small></div>
+          <span class="flow-arrow"><svg class="ic"><use href="#i-arrow"/></svg></span>
+          <div class="flow-node"><span class="fn-ico"><svg class="ic"><use href="#i-leaf"/></svg></span><b>茶养师 / 门店</b><small>OPC 创业者 · 代理 · 门店</small></div>
+          <span class="flow-arrow"><svg class="ic"><use href="#i-arrow"/></svg></span>
+          <div class="flow-node"><span class="fn-ico"><svg class="ic"><use href="#i-star"/></svg></span><b>消费者</b><small>喝到一杯有出处的茶</small></div>
+        </div>
       </div>
-
-      <div class="msg me"><div class="txt">哪些老客该提醒回购了？</div></div>
-
-      <div class="msg ai">
-        <div class="who">👥 识人掌柜</div>
-        <div class="txt">到点的一共 <b>1,284 位</b>，其中超期的 3 位最该先管：<br><br>· <b>周慧敏</b> — 超 14 天，只买明前龙井，去年买了 4 次<br>· <b>王德明</b> — 超 6 天，偏爱白牡丹，喜欢醇厚的<br>· <b>林予安</b> — 还有 3 天到点，古树晒红一买两饼<br><br>三位的话术都按他们的口味写好了，您点头就发。</div>
-        <div class="shot">依据：会员口味档案 · 各自回购周期</div>
+      <div class="grid-2-1" style="margin-top:16px">
+        <div class="card">
+          <div class="card-h"><h3>可推广商品</h3><span class="hint">选品示例 · 品类参考图 · <a href="credits.html" target="_blank" rel="noopener">摄影署名</a> · 规格 · 佣金 · 库存 · 发货 · 售后 · 素材许可</span><span class="pill live">选品中心</span></div>
+          <div class="card-b supply-list">
+            <div class="supply-item detail"><img src="assets/tea-photos/desk.jpg" alt=""><div class="s-info"><b>云岫 · 福鼎白茶</b><small>云岫茶业 · 2024 一级 · 100g · 建议零售价 ¥198</small><div class="s-spec-grid"><span>佣金口径 18%（按实付）</span><span>库存 60 罐</span><span>茶企直发 · 48 小时</span><span>未开封 7 天可退</span><span class="commission">素材许可：图 / 视频 / 文案</span></div></div><div class="s-act"><button class="btn sm primary" data-promote="云岫福鼎白茶">我要推广</button><span class="tiny-note">先核验授权</span></div></div>
+            <div class="supply-item detail"><div class="giftMock" aria-label="双罐礼盒示意"><i></i><i></i><small>双罐礼盒 · 示意</small></div><div class="s-info"><b>冬日茶礼 · 双罐礼盒</b><small>云岫茶业 · 节庆限定 · 建议零售价 ¥298</small><div class="s-spec-grid"><span>佣金口径 20%（按实付）</span><span>库存 24 盒</span><span>茶企直发 · 72 小时</span><span>未开封 7 天可退</span><span class="commission">素材许可：图 / 视频 / 文案</span></div></div><div class="s-act"><button class="btn sm primary" data-promote="冬日茶礼双罐礼盒">我要推广</button><span class="tiny-note">先核验授权</span></div></div>
+            <div class="supply-item detail"><img src="assets/tea-photos/rougui.jpg" alt=""><div class="s-info"><b>武夷岩韵 · 肉桂</b><small>干茶参考图 · 2024 春茶 · 建议零售价 ¥268</small><div class="s-spec-grid"><span>佣金口径 15%（按实付）</span><span>库存 38 罐</span><span>茶企直发 · 48 小时</span><span>未开封 7 天可退</span><span class="commission">素材许可：图 / 文案</span></div></div><div class="s-act"><button class="btn sm primary" data-promote="武夷岩韵肉桂">我要推广</button><span class="tiny-note">先核验授权</span></div></div>
+          </div>
+        </div>
+        <div class="stack">
+          <div class="card">
+            <div class="card-h"><h3>我的选品</h3><span class="hint">茶养师视角</span></div>
+            <div class="card-b stat-grid"><div><b>1</b><span>已推广商品</span></div><div><b>已认证</b><span>推广授权</span></div><div><b>实时</b><span>订单与发货跟踪</span></div><div><b>按实付</b><span>佣金结算口径</span></div></div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>推广流程</h3><span class="hint">每一步都有记录</span></div>
+            <div class="card-b todo-list">
+              <div class="todo"><span class="num">1</span><div><b>核验推广授权</b><small>账号、商品、素材范围逐项确认</small></div><span class="pill done">可核验</span></div>
+              <div class="todo"><span class="num">2</span><div><b>生成个人推广包</b><small>海报 3 · 视频 1 · 文案 7 · 专属链接</small></div><span class="pill">下一步</span></div>
+              <div class="todo"><span class="num">3</span><div><b>发布获客与订单跟踪</b><small>发货、退款、售后按真实订单流转</small></div><span class="pill">待成交</span></div>
+              <div class="todo"><span class="num">4</span><div><b>佣金结算</b><small>与真实交易挂钩，退款自动冲回</small></div><span class="pill">待结算</span></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>企业视角</h3><span class="hint">渠道使用情况</span></div>
+            <div class="card-b voice-list">
+              <div><b>素材使用</b><span>哪家门店用了哪张图 / 哪条视频</span></div>
+              <div><b>渠道授权</b><span>授权范围、有效期、可随时收回</span></div>
+              <div><b>订单来源</b><span>按推广人、渠道、商品追踪成交</span></div>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="msg ai welcome">
-        <div class="who">✦ 六位掌柜</div>
-        <div class="txt">秦老板，想问什么直接说。<br><br>比如：<br>· 这周到期的货款有多少<br>· 张记茶行为什么不进货了<br>· 这批 B2311 能不能出</div>
+    <!-- ==================== 订单与结算 ==================== -->
+    <section class="view" id="v-orders">
+      <div class="page-head">
+        <div><h2>订单与结算</h2><p class="sub">从客户下单到佣金结算，每一笔都清清楚楚</p></div>
+        <div class="acts"><button class="btn" data-toast="已导出本月订单">导出订单</button><button class="btn primary" data-toast="已打开新建订单">＋ 新建订单</button></div>
       </div>
-    </div>
-
-    <form class="chat-in" id="chatForm">
-      <input type="text" id="chatIn" placeholder="问掌柜一句…（比如：这批料该不该收）" autocomplete="off">
-      <button type="submit" class="btn primary">发送</button>
-    </form>
-  </div>
-</section>
-
-<section class="view" id="v-orders">
-  <div class="page-head">
-    <h2>订单</h2>
-    <div class="sub">本月 1,842 单 · 成交 2,140 万</div>
-    <div class="acts"><button class="btn">导出</button><button class="btn primary">＋ 新建订单</button></div>
-  </div>
-
-  <div class="filter-row">
-    <button class="btn sm on" data-filter="all">全部 1,842</button>
-    <button class="btn sm" data-filter="ship">待发货 24</button>
-    <button class="btn sm" data-filter="pay">待付款 11</button>
-    <button class="btn sm" data-filter="done">已完成 1,807</button>
-  </div>
-
-  <div class="card">
-    <div class="tbl-wrap">
-      <table class="tbl">
-        <thead><tr><th>单号</th><th>客户</th><th>品项</th><th class="r">金额</th><th>渠道</th><th>日期</th><th class="c">状态</th></tr></thead>
-        <tbody>
-          <tr><td class="num">SO-2611-1842</td><td>深圳前海智远科技</td><td>企业礼盒 300 份</td><td class="r num">¥ 168,000</td><td class="sub">团购</td><td class="sub">11-19</td><td class="c"><span class="tag info">待发货</span></td></tr>
-          <tr><td class="num">SO-2611-1841</td><td>张记茶行</td><td>拼配红茶 200kg</td><td class="r num">¥ 128,000</td><td class="sub">经销</td><td class="sub">11-19</td><td class="c"><span class="tag warn">待付款</span></td></tr>
-          <tr><td class="num">SO-2611-1840</td><td>顺兴茶庄</td><td>古树晒红 60 饼</td><td class="r num">¥ 46,800</td><td class="sub">经销</td><td class="sub">11-19</td><td class="c"><span class="tag info">待发货</span></td></tr>
-          <tr><td class="num">SO-2611-1839</td><td>林予安</td><td>古树晒红 357g ×2</td><td class="r num">¥ 1,560</td><td class="sub">私域</td><td class="sub">11-19</td><td class="c"><span class="tag ok">已发货</span></td></tr>
-          <tr><td class="num">SO-2611-1838</td><td>永和茶业</td><td>礼盒线组合 120 套</td><td class="r num">¥ 86,400</td><td class="sub">经销</td><td class="sub">11-18</td><td class="c"><span class="tag ok">已签收</span></td></tr>
-          <tr><td class="num">SO-2611-1837</td><td>周慧敏</td><td>明前龙井 250g</td><td class="r num">¥ 680</td><td class="sub">私域</td><td class="sub">11-18</td><td class="c"><span class="tag ok">已签收</span></td></tr>
-          <tr><td class="num">SO-2611-1836</td><td>广州荔湾商超</td><td>白牡丹 200g ×400</td><td class="r num">¥ 119,200</td><td class="sub">商超</td><td class="sub">11-18</td><td class="c"><span class="tag info">待发货</span></td></tr>
-          <tr><td class="num">SO-2611-1835</td><td>香港恒昌贸易</td><td>滇红金针 25kg（外）</td><td class="r num">¥ 92,000</td><td class="sub">外贸</td><td class="sub">11-17</td><td class="c"><span class="tag warn">待付款</span></td></tr>
-          <tr><td class="num">SO-2611-1834</td><td>王德明</td><td>白牡丹 200g ×3</td><td class="r num">¥ 894</td><td class="sub">私域</td><td class="sub">11-17</td><td class="c"><span class="tag ok">已签收</span></td></tr>
-          <tr><td class="num">SO-2611-1833</td><td>汇丰茶行</td><td>肉桂岩茶 80 罐</td><td class="r num">¥ 43,200</td><td class="sub">经销</td><td class="sub">11-17</td><td class="c"><span class="tag ok">已发货</span></td></tr>
-          <tr><td class="num">SO-2611-1832</td><td>深圳福田商会</td><td>年会礼品 200 份</td><td class="r num">¥ 156,000</td><td class="sub">团购</td><td class="sub">11-16</td><td class="c"><span class="tag ok">已签收</span></td></tr>
-          <tr><td class="num">SO-2611-1831</td><td>李慕白</td><td>老白茶 350g</td><td class="r num">¥ 1,280</td><td class="sub">私域</td><td class="sub">11-16</td><td class="c"><span class="tag ok">已签收</span></td></tr>
-          <tr><td class="num">SO-2611-1830</td><td>南岭茶栈</td><td>陈皮普洱 120 罐</td><td class="r num">¥ 21,600</td><td class="sub">经销</td><td class="sub">11-15</td><td class="c"><span class="tag ok">已发货</span></td></tr>
-          <tr><td class="num">SO-2611-1829</td><td>陈瑞芳</td><td>滇红金针 250g ×4</td><td class="r num">¥ 1,680</td><td class="sub">私域</td><td class="sub">11-15</td><td class="c"><span class="tag ok">已签收</span></td></tr>
-          <tr><td class="num">SO-2611-1828</td><td>东莞石龙商行</td><td>金骏眉礼盒 60 套</td><td class="r num">¥ 58,800</td><td class="sub">经销</td><td class="sub">11-15</td><td class="c"><span class="tag ok">已签收</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<section class="view" id="v-shop">
-  <div class="page-head">
-    <h2>门店与账号</h2>
-    <div class="sub">这里是系统的基本设置</div>
-  </div>
-
-  <div class="grid g-2" style="margin-bottom:16px;">
-    <div class="card">
-      <div class="card-h"><h3>主体信息</h3></div>
-      <div class="card-b">
-        <div class="kv"><span>企业名称</span><b>启橙茶业（深圳）有限公司</b></div>
-        <div class="kv"><span>门店</span><b>总店 · 深圳宝安</b></div>
-        <div class="kv"><span>主营</span><b>普洱 · 白茶 · 红茶 · 绿茶（自有茶园 + 合作基地）</b></div>
-        <div class="kv"><span>年销规模</span><b>2.14 亿（2026 年至今）</b></div>
-        <div class="kv"><span>开通时间</span><b>2025-03-18</b></div>
+      <div class="kpi-row three">
+        <div class="kpi"><div class="kpi-top"><span class="kk">本月订单</span><span class="kp up">▲ 12.4%</span></div><div class="kv">186<small>单</small></div><div class="ks">客单价 ¥2,614 · 退货率 1.2%</div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">待发货</span></div><div class="kv">12<small>单</small></div><div class="ks">今日需发出 5 单</div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">可结算佣金</span><span class="kp up">▲ 8.2%</span></div><div class="kv">28,640<small>元</small></div><div class="ks">已结算 18,200 元 · 待结算 10,440 元</div></div>
       </div>
-    </div>
-
-    <div class="card">
-      <div class="card-h"><h3>六位掌柜 · 在岗状态</h3><span class="hint">可随时开停</span></div>
-      <div class="card-b">
-        <div class="swrow"><div class="swk">🧾 看仓掌柜<em>管货和钱</em></div><div class="sw on"></div></div>
-        <div class="swrow"><div class="swk">🍵 风味掌柜<em>管口感</em></div><div class="sw on"></div></div>
-        <div class="swrow"><div class="swk">🔍 验货掌柜<em>管信任</em></div><div class="sw on"></div></div>
-        <div class="swrow"><div class="swk">🛡 把关掌柜<em>管不出事</em></div><div class="sw on"></div></div>
-        <div class="swrow"><div class="swk">👥 识人掌柜<em>管客户</em></div><div class="sw on"></div></div>
-        <div class="swrow"><div class="swk">🌿 茶养掌柜<em>管喝什么</em></div><div class="sw on"></div></div>
+      <div class="filter-row" id="orderFilter" style="margin-top:16px"><button class="on" data-filter="all">全部订单</button><button data-filter="wait">待发货 12</button><button data-filter="done">已完成 168</button><button data-filter="refund">售后 2</button></div>
+      <div class="grid-2-1">
+        <div class="card">
+          <div class="card-h"><h3>订单列表</h3><span class="hint">最近 6 笔</span></div>
+          <div class="table-wrap"><table class="table" id="orderTable">
+            <thead><tr><th>订单号</th><th>客户 / 商品</th><th>渠道</th><th>金额</th><th>状态</th><th>时间</th></tr></thead>
+            <tbody>
+              <tr data-status="wait"><td>#CZ20261217-018</td><td><b>林女士</b><small>冬日茶礼 · 双罐礼盒</small></td><td>朋友圈</td><td>¥298</td><td><span class="pill warn">待发货</span></td><td>今天 11:02</td></tr>
+              <tr data-status="wait"><td>#CZ20261217-017</td><td><b>陈先生的团队</b><small>企业茶礼 · 80 份</small></td><td>企业团购</td><td>¥23,840</td><td><span class="pill warn">待发货</span></td><td>今天 10:28</td></tr>
+              <tr data-status="done"><td>#CZ20261216-096</td><td><b>周女士</b><small>云岫福鼎白茶 · 100g</small></td><td>会员复购</td><td>¥198</td><td><span class="pill done">已完成</span></td><td>昨天 16:40</td></tr>
+              <tr data-status="done"><td>#CZ20261216-088</td><td><b>吴先生</b><small>武夷岩韵 · 肉桂</small></td><td>直播间</td><td>¥268</td><td><span class="pill done">已完成</span></td><td>昨天 15:12</td></tr>
+              <tr data-status="done"><td>#CZ20261215-072</td><td><b>赵女士</b><small>冬至茶会 · 双人席</small></td><td>茶会报名</td><td>¥396</td><td><span class="pill done">已完成</span></td><td>12-15 18:05</td></tr>
+              <tr data-status="refund"><td>#CZ20261214-051</td><td><b>孙先生</b><small>白牡丹 · 150g</small></td><td>线上商城</td><td>¥158</td><td><span class="pill danger">售后中</span></td><td>12-14 09:30</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div class="stack">
+          <div class="card">
+            <div class="card-h"><h3>佣金结算</h3><span class="hint">茶养师推广</span></div>
+            <div class="card-b settle-list">
+              <div><span>本月已结算</span><b>¥18,200</b></div>
+              <div><span>待结算（满 7 天）</span><b>¥10,440</b></div>
+              <div><span>结算中</span><b>¥3,280</b></div>
+              <button class="btn primary wide" data-toast="提现申请已提交，预计 1-2 个工作日到账">申请提现</button>
+              <p class="tiny-note">佣金与实际商品交易挂钩，每一笔可追溯。</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>售后提醒</h3><span class="hint">1 条</span></div>
+            <div class="card-b"><div class="audit amber"><div class="a-head"><span class="pill warn">售后中</span><b>白牡丹 · 150g</b><small>孙先生 · 12-14</small></div><p class="a-issue">客户反馈包装在运输中受潮，建议补发或退款。</p><div class="btn-row"><button class="btn sm primary" data-toast="已安排补发">安排补发</button><button class="btn sm" data-toast="已打开详情">查看详情</button></div></div></div>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="card">
-    <div class="card-h"><h3>账号与权限</h3><span class="hint">3 个账号</span></div>
-    <div class="tbl-wrap">
-      <table class="tbl">
-        <thead><tr><th>姓名</th><th>角色</th><th>能看什么</th><th class="c">状态</th></tr></thead>
-        <tbody>
-          <tr><td>秦老板</td><td class="sub">老板</td><td class="sub">全部，含毛利与收料决策</td><td class="c"><span class="tag ok">在用</span></td></tr>
-          <tr><td>林小雅</td><td class="sub">店长</td><td class="sub">订单 · 库存 · 客户，不含毛利</td><td class="c"><span class="tag ok">在用</span></td></tr>
-          <tr><td>周师傅</td><td class="sub">审评</td><td class="sub">口感档案 · 批次审评</td><td class="c"><span class="tag ok">在用</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
+    <!-- ==================== 专业成长 ==================== -->
+    <section class="view" id="v-growth">
+      <div class="page-head">
+        <div><h2>专业成长</h2><p class="sub">从学会知识，到能独立开展业务 · 个人 IP、训练、陪练与复盘</p></div>
+        <div class="acts"><button class="btn" data-toast="已打开学习路径">学习路径</button><button class="btn primary" data-toast="已新建个人 IP 计划">＋ 个人 IP 计划</button></div>
+      </div>
+      <div class="kpi-row four">
+        <div class="kpi"><div class="kpi-top"><span class="kk">已学课程</span><span class="kp up">▲ 3 节</span></div><div class="kv">12<small>节</small></div><div class="ks">本周学习 86 分钟</div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">专业证书</span></div><div class="kv">1<small>项</small></div><div class="ks">茶养师职业技能证书 · 已存</div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">练习次数</span></div><div class="kv">36<small>次</small></div><div class="ks">接待 / 冲泡 / 销售陪练</div></div>
+        <div class="kpi"><div class="kpi-top"><span class="kk">内容产出</span></div><div class="kv">48<small>条</small></div><div class="ks">本月发布 18 条 · 带来咨询 26 次</div></div>
+      </div>
+      <div class="grid-2-1" style="margin-top:16px">
+        <div class="stack">
+          <div class="card">
+            <div class="card-h"><h3>个人 IP 打造</h3><span class="hint">文案先生与生意军师协作</span><button class="link-btn" data-toast="已打开个人 IP 档案">档案 →</button></div>
+            <div class="card-b">
+              <div class="ip-grid">
+                <div><span>定位</span><b>懂茶、会办茶会的社区茶养师</b></div>
+                <div><span>简介</span><b>“我在福州，帮大家把茶喝明白。” · 32 字</b></div>
+                <div><span>首条视频</span><b>《冬天围炉，先喝哪一杯白茶》</b></div>
+                <div><span>30 天选题</span><b>已排 18 个 · 节气 / 冲泡 / 茶会</b></div>
+              </div>
+              <div class="btn-row" style="margin-top:12px"><button class="btn sm primary" data-work-open="writer:moments">继续生成内容</button><button class="btn sm" data-work-open="strategist:sell">销售陪练</button></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>学习路径</h3><span class="hint">按茶养师成长阶段推荐</span></div>
+            <div class="card-b">
+              <div class="path-list">
+                <div><span class="path-dot done">✓</span><div><b>茶疗茶养基础</b><small>已学完 · 6 节 · 证书课程</small></div><span class="pill done">已完成</span></div>
+                <div><span class="path-dot">2</span><div><b>服务规范与茶会执行</b><small>本周 · 3 节 · 含 8 人茶会演练</small></div><button class="btn sm" data-toast="已打开课程：服务规范与茶会执行">继续学</button></div>
+                <div><span class="path-dot">3</span><div><b>个人 IP 与内容获客</b><small>下周 · 4 节 · 含 30 天选题</small></div><button class="btn sm" data-toast="已加入学习计划">加入计划</button></div>
+                <div><span class="path-dot">4</span><div><b>销售陪练与客户回访</b><small>进阶 · 6 节 · 模拟对话</small></div><button class="btn sm" data-toast="已打开销售陪练">去练习</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="stack">
+          <div class="card">
+            <div class="card-h"><h3>本周练习</h3><span class="hint">3 项</span></div>
+            <div class="card-b todo-list">
+              <div class="todo"><span class="num">1</span><div><b>接待一个“客户嫌贵”</b><small>销售陪练 · 约 3 分钟</small></div><button class="btn sm" data-toast="已开始销售陪练">开始</button></div>
+              <div class="todo"><span class="num">2</span><div><b>8 人茶会主持演练</b><small>茶养服务 · 约 10 分钟</small></div><button class="btn sm" data-toast="已打开茶会演练">开始</button></div>
+              <div class="todo"><span class="num">3</span><div><b>写一条冬日朋友圈</b><small>文案练习 · 约 2 分钟</small></div><button class="btn sm" data-toast="已打开文案练习">开始</button></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>证书与档案</h3><span class="hint">授权后可对外展示</span></div>
+            <div class="card-b cert-row"><span class="cert-seal">茶</span><div><b>茶养师职业技能证书</b><small>编号已存 · 有效期至 2029-12</small><span class="pill done">已认证</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
   </div><!-- /content -->
 </div><!-- /main -->
 
+<!-- 上传后商品确认 -->
+<div class="pc-mask" id="pcMask"></div>
+<div class="pc-modal" id="pcModal" role="dialog" aria-modal="true" aria-labelledby="pcTitle" hidden>
+  <div class="lm-head"><b id="pcTitle">确认这次使用的商品</b><button class="pal-close" id="pcClose" aria-label="关闭">×</button></div>
+  <div class="pc-body"><div class="pc-img"><img id="pcPreview" src="" alt="上传的包装照"></div>
+    <div class="pc-fields"><p class="pc-lead" id="pcLead"></p>
+      <div class="pc-grid"><label>品牌<input id="pcBrand" placeholder="例如：神农元申"></label><label>完整品名<input id="pcName" placeholder="例如：普洱茶茶多酚"></label><label>食品品类<input id="pcCategory" placeholder="例如：固体饮品"></label><label>净含量 / 规格<input id="pcSpec" placeholder="例如：35 克（5 克 × 7 袋）"></label></div>
+      <p class="pc-note">本次暂不显示价格；售价、库存待核实。未勾选创作权限时可先存为「待授权草稿」，不默认授予创作权限。</p>
+      <div class="pc-perms" id="pcPerms">
+        <label><input type="checkbox" checked disabled><span>存档（允许保存为待授权草稿）</span></label>
+        <label><input type="checkbox" id="pcPermImage"><span>用图（按该包装照生成商品图）</span></label>
+        <label><input type="checkbox" id="pcPermVideo"><span>衍生创作（用该商品图做视频）</span></label>
+        <label><input type="checkbox" id="pcPermCopy"><span>文案（按商品资料生成营销文案）</span></label>
+        <label><input type="checkbox" disabled><span>对外发布（本机不支持，正式版需渠道授权）</span></label>
+      </div>
+      <p class="pc-note" id="pcOcrNote"></p>
+      <div class="btn-row"><button class="btn primary" id="pcConfirm">确认并继续</button><button class="btn" id="pcEdit">修改资料</button><button class="btn" id="pcRetake">换一张照片</button></div>
+    </div></div>
+</div>
+
+<div class="wf-toast" id="wfToast" role="status"></div>
+
+<!-- 手机号登录 -->
+<div class="login-mask" id="loginMask"></div>
+<div class="login-modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle" hidden>
+  <div class="lm-head"><b id="loginTitle">登录 / 注册</b><button class="pal-close" id="loginClose" aria-label="关闭">×</button></div>
+  <p class="lm-sub">未登录可浏览公开首页与工作坊；登录后可上传素材、保存作品并继续原任务。</p>
+  <form id="loginForm" novalidate autocomplete="on">
+    <div class="lm-field"><label for="loginPhone">+86 手机号</label><input id="loginPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="请输入 11 位手机号" maxlength="11"></div>
+    <div class="lm-row captchaRow"><div class="lm-field"><label for="loginCode">图形验证码</label><input id="loginCode" name="code" type="text" inputmode="numeric" autocomplete="off" placeholder="图中4位数字" maxlength="4"></div><button type="button" id="refreshCode" aria-label="看不清，换一张验证码"><span>换一张 ↻</span><canvas id="codePic" width="272" height="104"></canvas></button></div>
+    <p class="lm-error" id="loginError" role="alert" hidden></p>
+    <label class="lm-agree"><input type="checkbox" id="loginAgree"><span>我已阅读并同意 <a href="#" data-toast="服务协议为演示占位，正式上线前需提供完整文本">服务协议</a> 与 <a href="#" data-toast="隐私政策为演示占位，正式上线前需提供完整文本">隐私政策</a></span></label>
+    <button class="btn primary lm-submit" type="submit" id="loginSubmit">登录 / 注册</button>
+    <p class="lm-note">本机体验：首次登录自动注册，不发送短信，不验证手机号归属。</p>
+  </form>
+</div>
+<div class="login-mask" id="accountMask"></div>
+<div class="login-modal account-modal" id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accountTitle" hidden>
+  <div class="lm-head"><b id="accountTitle">账号</b><button class="pal-close" id="accountClose" aria-label="关闭">×</button></div>
+  <p class="lm-phone" id="accountPhone"></p>
+  <p class="lm-note">当前为本机演示账号；个人作品与草稿只在这台设备可见。</p>
+  <button class="btn" id="logoutBtn">退出登录</button>
+</div>
+
+<!-- 切换身份任务归属提示 -->
+<div class="role-mask" id="roleMask"></div>
+<div class="role-modal" id="roleModal" role="dialog" aria-modal="true" aria-labelledby="rmTitle">
+  <div class="rm-head"><b id="rmTitle">切换到 <span id="rmRole">门店</span></b><button class="pal-close" id="rmClose">×</button></div>
+  <p class="rm-desc">当前任务仍在进行。切换身份只改变推荐团队与可用权限，<b>不会</b>把上一个身份的任务、客户或素材自动交给新主体。</p>
+  <div class="rm-hint">草稿会保留；您可以继续原任务，也可以新身份另开一单。</div>
+  <div class="rm-actions"><button class="btn primary" id="rmContinue">继续原任务（保留当前对话）</button><button class="btn" id="rmNew">以新身份新建（保留草稿）</button></div>
+</div>
+
+<!-- 直接吩咐弹层 -->
+<div class="palette-mask" id="paletteMask"></div>
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="直接吩咐">
+  <div class="pal-head"><span class="eyebrow">大掌柜 · 直接吩咐</span><button class="pal-close" id="palClose">×</button></div>
+  <form id="palForm" class="pal-form"><input id="palInput" placeholder="告诉掌柜，今天想做什么生意？" autocomplete="off"><button type="submit"><svg class="ic"><use href="#i-send"/></svg></button></form>
+  <div class="pal-chips"><button data-task="image">电商生图</button><button data-task="video">带货视频</button><button data-task="poster">营销海报</button><button data-task="moments">朋友圈</button><button data-task="xhs">小红书</button><button data-task="live">直播话术</button><button data-task="sell">帮我卖茶</button><button data-task="meeting">策划茶会</button><button data-task="tea">茶养问答</button></div>
+  <div class="pal-hint">六位伙计听候调用 · 说完后自动安排到对应工作台</div>
+</div>
+
+<nav class="bottom-nav" aria-label="手机底栏">
+  <button data-v="home" class="on"><svg class="ic"><use href="#i-home"/></svg><span>首页</span></button>
+  <button data-work="chief"><svg class="ic"><use href="#i-spark"/></svg><span>智能体</span></button>
+  <button class="bn-center" id="voiceBtn"><span class="bn-plus">＋</span><small>吩咐</small></button>
+  <button data-v="collab"><svg class="ic"><use href="#i-net"/></svg><span>选品</span></button>
+  <button data-v="house"><svg class="ic"><use href="#i-house"/></svg><span>我的</span></button>
+</nav>
+
+<div class="voice-mask" id="voiceMask"></div>
+<div class="voice-modal" id="voiceModal" role="dialog" aria-modal="true" aria-label="语音吩咐">
+  <div class="vm-head"><span class="eyebrow">语音吩咐 · 大掌柜</span><button id="voiceClose" class="pal-close">×</button></div>
+  <div class="voice-unavailable"><span class="vu-ico">🎙</span><b>语音识别尚未接入</b><p>当前版本请先用文字输入。接入语音后，会先展示识别文本，确认后再提交，并支持拒绝授权、重录与改字。</p><div class="btn-row" style="justify-content:center;margin-top:12px"><button class="btn primary" id="vmEdit">改用文字输入</button><button class="btn" id="voiceClose2">关闭</button></div></div>
+</div>
+
+<div class="lightbox" id="lightbox"><button id="lightboxClose" aria-label="关闭">×</button><img id="lightboxImg" src="" alt=""></div>
+
+<div class="toast" id="toast"></div>
+<script src="assets/offline-data.js"></script>
 <script src="assets/app.js"></script>
-</body>
+
+<script>
+(function(){
+  var KEY='czg_theme';
+  function apply(t){
+    t=t==='night'?'night':'day';
+    document.documentElement.setAttribute('data-theme',t);
+    document.body.setAttribute('data-theme',t);
+    var l=document.getElementById('themeCss'); if(l) l.href='assets/'+(t==='night'?'night.css':'day.css');
+    var b=document.getElementById('themeToggle');
+    if(b){b.title=t==='night'?'切换到日间版':'切换到夜间版';b.setAttribute('aria-label',b.title)}
+  }
+  try{apply(localStorage.getItem(KEY)||'day')}catch(e){apply('day')}
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('#themeToggle'); if(!b) return;
+    var t=document.documentElement.getAttribute('data-theme')==='night'?'day':'night';
+    try{localStorage.setItem(KEY,t)}catch(e){}
+    apply(t);
+  });
+})();
+</script>
+<script>document.querySelector('#worksFilter').onclick=e=>{const b=e.target.closest('[data-filter]');if(!b)return;document.querySelectorAll('#worksFilter button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('#worksGrid .wcard').forEach(x=>x.hidden=b.dataset.filter!=='all'&&x.dataset.kind!==b.dataset.filter)}</script></body>
 </html>
