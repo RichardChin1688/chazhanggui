@@ -1,0 +1,7 @@
+/* 茶掌柜 V12 · 研发改进补充 */
+.login-state{height:30px;padding:0 10px;border:1px solid var(--v-line);border-radius:999px;background:var(--v-surface);color:var(--v-sub);font-size:11.5px;white-space:nowrap;font-family:inherit;cursor:pointer}
+.login-state:hover{border-color:var(--v-primary);color:var(--v-primary)}
+.login-state.on{color:var(--v-primary);border-color:var(--v-line2);background:var(--v-paper);font-weight:600}
+@media(max-width:900px){.login-state{display:none}}
+/* 审核摘要操作较多时自动换行，保持结论附近可点 */
+.audit-summary .btn-row{flex-wrap:wrap}
